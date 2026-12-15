@@ -2003,11 +2003,28 @@ def wilson(hits, n):
     return [max(0, (center-radius)/(n+z*z)), min(1, (center+radius)/(n+z*z))]
 
 
+def _slash_paths(command):
+    r"""Turn Windows separators into slashes without undoing shell escapes.
+
+    An unquoted `cat .agents\skills\...\SKILL.md` uses backslash as a
+    separator. POSIX lexing treats that backslash as an escape and deletes
+    it, so the skill path never matches.
+    """
+    kept = set(" \t\r\n\"'\\;&|`$")
+    out = []
+    for index, char in enumerate(command):
+        if char == "\\" and index + 1 < len(command) and command[index + 1] not in kept:
+            char = "/"
+        out.append(char)
+    return "".join(out)
+
+
 def skill_read(command, name):
     """Recognize common direct file reads, including a shell's quoted -c script."""
     path = ".agents/skills/" + name + "/SKILL.md"
     readers = {"cat", "sed", "head", "tail", "less", "more", "bat", "nl", "awk"}
     try:
+        command = _slash_paths(command)
         words = shlex.split(command)
         if words and Path(words[0]).name in ("sh", "bash", "zsh", "dash"):
             command = words[-1]

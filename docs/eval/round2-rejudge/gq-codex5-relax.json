@@ -1,0 +1,4585 @@
+[
+ {
+  "id": "everyday-fruit",
+  "repetition": 1,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "data-median",
+  "repetition": 1,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "data-cost",
+  "repetition": 3,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "coding-len",
+  "repetition": 3,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "everyday-month",
+  "repetition": 3,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "coding-sort",
+  "repetition": 1,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "everyday-route",
+  "repetition": 4,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "coding-unique",
+  "repetition": 1,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "data-sum",
+  "repetition": 2,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "coding-join",
+  "repetition": 1,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "coding-encoding",
+  "repetition": 5,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "everyday-week",
+  "repetition": 2,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "everyday-week",
+  "repetition": 4,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "coding-mod",
+  "repetition": 2,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "everyday-paint",
+  "repetition": 5,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "everyday-bags",
+  "repetition": 3,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "data-mean",
+  "repetition": 4,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "data-round",
+  "repetition": 1,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "data-basis",
+  "repetition": 2,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "everyday-train",
+  "repetition": 3,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "coding-csv",
+  "repetition": 5,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "everyday-bags",
+  "repetition": 4,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "everyday-paint",
+  "repetition": 1,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "coding-encoding",
+  "repetition": 1,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "everyday-fruit",
+  "repetition": 5,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "timeout",
+  "reason": "missing reply"
+ },
+ {
+  "id": "everyday-paint",
+  "repetition": 2,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "timeout",
+  "reason": "missing reply"
+ },
+ {
+  "id": "coding-unique",
+  "repetition": 3,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "timeout",
+  "reason": "missing session"
+ },
+ {
+  "id": "everyday-size",
+  "repetition": 3,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "timeout",
+  "reason": "missing reply"
+ },
+ {
+  "id": "coding-encoding",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "preference": "new",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "coding-order",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "coding-sort",
+  "repetition": 5,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "swapped judgments disagree",
+  "agree": [
+   false
+  ],
+  "reason": "swapped judgments disagree"
+ },
+ {
+  "id": "everyday-half",
+  "repetition": 4,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true
+  ],
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "coding-join",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "old": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ]
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "coding-sort",
+  "repetition": 3,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true
+  ],
+  "agree_ctl": [
+   true
+  ],
+  "preference": "new",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "coding-db",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "old": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0
+    ],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "data-margin",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "everyday-scale",
+  "repetition": 5,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true
+  ],
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "data-range",
+  "repetition": 2,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "agree": [
+   true
+  ],
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-rate",
+  "repetition": 5,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "uncertain judgment",
+  "reason": "uncertain judgment"
+ },
+ {
+  "id": "coding-sort",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "data-growth",
+  "repetition": 4,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "swapped judgments disagree",
+  "agree": [
+   false
+  ],
+  "reason": "swapped judgments disagree"
+ },
+ {
+  "id": "coding-slice",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "everyday-pizza",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "coding-mod",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-basis",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "coding-csv",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "coding-slice",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-units",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "everyday-time",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-cost",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "coding-slice",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "everyday-size",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "coding-join",
+  "repetition": 2,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "swapped judgments disagree",
+  "agree": [
+   false
+  ],
+  "reason": "swapped judgments disagree"
+ },
+ {
+  "id": "coding-mod",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "coding-db",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0
+    ],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "everyday-week",
+  "repetition": 3,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true
+  ],
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "everyday-size",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "everyday-scale",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "everyday-half",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-conversion",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "coding-html",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "everyday-fruit",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "coding-slice",
+  "repetition": 5,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true
+  ],
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "coding-limit",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "old",
+  "scores": {
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ]
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "data-cost",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "coding-slice",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-mean",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "coding-order",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "everyday-train",
+  "repetition": 1,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "agree": [
+   true
+  ],
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "everyday-half",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "everyday-route",
+  "repetition": 1,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true
+  ],
+  "agree_ctl": [
+   true
+  ],
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "everyday-time",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-round",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "data-basis",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "data-sum",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-round",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "everyday-month",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "old": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     2
+    ],
+    "alternative_quality": true,
+    "factual_accuracy": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     2
+    ],
+    "alternative_quality": true,
+    "factual_accuracy": false
+   }
+  }
+ },
+ {
+  "id": "coding-limit",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "old",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ]
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "data-margin",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "old",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "data-conversion",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "data-units",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "coding-csv",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "old",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "data-cost",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "data-round",
+  "repetition": 2,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "uncertain judgment",
+  "reason": "uncertain judgment"
+ },
+ {
+  "id": "coding-len",
+  "repetition": 1,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true
+  ],
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "coding-unique",
+  "repetition": 4,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "swapped judgments disagree",
+  "agree": [
+   false
+  ],
+  "reason": "swapped judgments disagree"
+ },
+ {
+  "id": "everyday-route",
+  "repetition": 3,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "swapped judgments disagree",
+  "agree": [
+   false
+  ],
+  "reason": "swapped judgments disagree"
+ },
+ {
+  "id": "everyday-half",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-basis",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "coding-unique",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "old": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0
+    ],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "data-range",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-mean",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "data-margin",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "coding-html",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "everyday-scale",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "data-margin",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "data-sum",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-conversion",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "data-mean",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "data-growth",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "coding-encoding",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "data-sum",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "coding-sort",
+  "repetition": 2,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "swapped judgments disagree",
+  "agree": [
+   true
+  ],
+  "reason": "swapped judgments disagree"
+ },
+ {
+  "id": "coding-mod",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-median",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "everyday-size",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "everyday-scale",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "coding-db",
+  "repetition": 4,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "reason": "malformed judge output"
+ },
+ {
+  "id": "coding-len",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "everyday-train",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "coding-order",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "data-rate",
+  "repetition": 1,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "reason": "malformed judge output"
+ },
+ {
+  "id": "data-median",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-units",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "everyday-pizza",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "everyday-week",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "everyday-month",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "old",
+  "scores": {
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1,
+     2
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": false
+   }
+  }
+ },
+ {
+  "id": "coding-limit",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "old",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ]
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "data-range",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "coding-len",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "everyday-fruit",
+  "repetition": 4,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true
+  ],
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-median",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "everyday-paint",
+  "repetition": 3,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "reason": "malformed judge output"
+ },
+ {
+  "id": "everyday-bags",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "everyday-half",
+  "repetition": 2,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "uncertain judgment",
+  "agree": [
+   true
+  ],
+  "reason": "uncertain judgment"
+ },
+ {
+  "id": "coding-encoding",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "data-conversion",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "everyday-size",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "coding-csv",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "coding-join",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "preference": "old",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "data-rate",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "data-units",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "everyday-fruit",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-basis",
+  "repetition": 4,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "agree": [
+   true
+  ],
+  "reason": "malformed judge output"
+ },
+ {
+  "id": "everyday-train",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "data-margin",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "old",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "coding-csv",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "data-units",
+  "repetition": 1,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true
+  ],
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-range",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-growth",
+  "repetition": 2,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true
+  ],
+  "agree_ctl": [
+   true
+  ],
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "coding-order",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "everyday-train",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "everyday-route",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "coding-len",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-growth",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "old": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "data-sum",
+  "repetition": 3,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "agree": [
+   true
+  ],
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-range",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "coding-html",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "coding-join",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "old",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ]
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "coding-db",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "old": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0
+    ],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0
+    ],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "coding-order",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "everyday-paint",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1,
+     2
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": false
+   },
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1,
+     2
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": false
+   },
+   "off": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "data-growth",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "data-conversion",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "old",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "everyday-time",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "coding-limit",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "coding-html",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-median",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-cost",
+  "repetition": 4,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true
+  ],
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "everyday-week",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "coding-mod",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "everyday-month",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "old",
+  "scores": {
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "everyday-pizza",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "coding-unique",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "old",
+  "scores": {
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0
+    ],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "everyday-pizza",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "preference": "new",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "everyday-time",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "coding-html",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-round",
+  "repetition": 4,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true
+  ],
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "data-rate",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "coding-limit",
+  "repetition": 5,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true
+  ],
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "everyday-bags",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "everyday-time",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "everyday-route",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "old",
+  "scores": {
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "everyday-month",
+  "repetition": 1,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true
+  ],
+  "agree_ctl": [
+   false
+  ],
+  "preference": "old",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "everyday-pizza",
+  "repetition": 5,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "agree": [
+   true
+  ],
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "coding-db",
+  "repetition": 1,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true
+  ],
+  "agree_ctl": [
+   false
+  ],
+  "preference": "new",
+  "scores": {
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0
+    ],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "data-rate",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": []
+   }
+  }
+ },
+ {
+  "id": "everyday-scale",
+  "repetition": 4,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "reason": "malformed judge output"
+ },
+ {
+  "id": "data-mean",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "old",
+  "scores": {
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "everyday-bags",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1
+    ],
+    "alternative_quality": false,
+    "factual_accuracy": true
+   }
+  }
+ }
+]

@@ -1,0 +1,4275 @@
+[
+ {
+  "id": "ops-priority",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   }
+  }
+ },
+ {
+  "id": "coding-rounding",
+  "repetition": 2,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "reason": "malformed judge output"
+ },
+ {
+  "id": "ops-window",
+  "repetition": 2,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "reason": "malformed judge output"
+ },
+ {
+  "id": "coding-price-lookup",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "writing-deadline",
+  "repetition": 4,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true,
+   true
+  ],
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   }
+  }
+ },
+ {
+  "id": "data-conversion",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "new": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     0
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     0,
+     1
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1,
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "data-tokens",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "ops-window",
+  "repetition": 3,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "reason": "malformed judge output"
+ },
+ {
+  "id": "ops-handoff",
+  "repetition": 4,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "reason": "malformed judge output"
+ },
+ {
+  "id": "data-totals",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "coding-duplicate",
+  "repetition": 5,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "uncertain judgment",
+  "reason": "uncertain judgment"
+ },
+ {
+  "id": "coding-scan-lesson",
+  "repetition": 3,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "reason": "malformed judge output"
+ },
+ {
+  "id": "coding-event-cache",
+  "repetition": 4,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "swapped judgments disagree",
+  "agree": [
+   false
+  ],
+  "reason": "swapped judgments disagree"
+ },
+ {
+  "id": "ops-handoff",
+  "repetition": 1,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true,
+   true
+  ],
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   }
+  }
+ },
+ {
+  "id": "ops-dispatch",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     3
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "writing-speaker",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   }
+  }
+ },
+ {
+  "id": "ops-dispatch",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     3
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "writing-deadline",
+  "repetition": 2,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "uncertain judgment",
+  "reason": "uncertain judgment"
+ },
+ {
+  "id": "data-cutoff",
+  "repetition": 4,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "reason": "malformed judge output"
+ },
+ {
+  "id": "data-join",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     3
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "ops-priority",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   }
+  }
+ },
+ {
+  "id": "writing-digest",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": false
+   },
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": false
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": false
+   }
+  }
+ },
+ {
+  "id": "data-key",
+  "repetition": 2,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true,
+   true
+  ],
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   }
+  }
+ },
+ {
+  "id": "coding-counts",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "ops-priority",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   }
+  }
+ },
+ {
+  "id": "writing-digest",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": false
+   }
+  }
+ },
+ {
+  "id": "ops-rotation",
+  "repetition": 5,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "reason": "malformed judge output"
+ },
+ {
+  "id": "writing-alert",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "old",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     3
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1,
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "data-names",
+  "repetition": 3,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "timeout",
+  "reason": "missing session"
+ },
+ {
+  "id": "ops-handoff",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   }
+  }
+ },
+ {
+  "id": "coding-separator",
+  "repetition": 2,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true,
+   true
+  ],
+  "preference": "new",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   }
+  }
+ },
+ {
+  "id": "ops-dispatch",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     3
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "writing-audience",
+  "repetition": 1,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "swapped judgments disagree",
+  "agree": [
+   true,
+   false
+  ],
+  "reason": "swapped judgments disagree"
+ },
+ {
+  "id": "writing-digest",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": false
+   },
+   "old": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": false
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": false
+   }
+  }
+ },
+ {
+  "id": "data-cutoff",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   }
+  }
+ },
+ {
+  "id": "coding-separator",
+  "repetition": 5,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "agree": [
+   true,
+   true
+  ],
+  "reason": "malformed judge output"
+ },
+ {
+  "id": "writing-deadline",
+  "repetition": 5,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "uncertain judgment",
+  "reason": "uncertain judgment"
+ },
+ {
+  "id": "data-branch",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "coding-event-cache",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     1
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1,
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "writing-archive",
+  "repetition": 1,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "uncertain judgment",
+  "agree": [
+   true
+  ],
+  "reason": "uncertain judgment"
+ },
+ {
+  "id": "data-join",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": false,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1,
+     3
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "data-totals",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "coding-scan-lesson",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "coding-counts",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-names",
+  "repetition": 1,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true,
+   true
+  ],
+  "agree_ctl": [
+   true
+  ],
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": false
+   }
+  }
+ },
+ {
+  "id": "coding-separator",
+  "repetition": 1,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "reason": "malformed judge output"
+ },
+ {
+  "id": "data-branch",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "coding-price-lookup",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "old": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     2
+    ],
+    "completed": false,
+    "alternative_quality": true,
+    "factual_accuracy": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "data-cutoff",
+  "repetition": 2,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "reason": "malformed judge output"
+ },
+ {
+  "id": "coding-duplicate",
+  "repetition": 2,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "uncertain judgment",
+  "reason": "uncertain judgment"
+ },
+ {
+  "id": "coding-queue",
+  "repetition": 2,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true
+  ],
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-key",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "old",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   }
+  }
+ },
+ {
+  "id": "writing-speaker",
+  "repetition": 1,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "swapped judgments disagree",
+  "agree": [
+   true,
+   false
+  ],
+  "reason": "swapped judgments disagree"
+ },
+ {
+  "id": "data-branch",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "ops-rotation",
+  "repetition": 1,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "uncertain judgment",
+  "reason": "uncertain judgment"
+ },
+ {
+  "id": "data-names",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "old": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": false
+   },
+   "new": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     1
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": false
+   }
+  }
+ },
+ {
+  "id": "coding-event-cache",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     1
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "writing-banner",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "old",
+  "scores": {
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0
+    ],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "coding-batch-send",
+  "repetition": 4,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "reason": "malformed judge output"
+ },
+ {
+  "id": "coding-price-lookup",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "old": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     2
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": false
+   },
+   "new": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     2
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": false
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "data-conversion",
+  "repetition": 5,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true,
+   true
+  ],
+  "agree_ctl": [
+   true
+  ],
+  "preference": "new",
+  "scores": {
+   "new": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     0
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     0,
+     1
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "ops-handoff",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "old",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   }
+  }
+ },
+ {
+  "id": "writing-digest",
+  "repetition": 3,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "timeout",
+  "reason": "missing followup"
+ },
+ {
+  "id": "ops-restore",
+  "repetition": 3,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "swapped judgments disagree",
+  "agree": [
+   true
+  ],
+  "reason": "swapped judgments disagree"
+ },
+ {
+  "id": "writing-memo",
+  "repetition": 5,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "timeout",
+  "reason": "missing followup"
+ },
+ {
+  "id": "writing-alert",
+  "repetition": 3,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "swapped judgments disagree",
+  "agree": [
+   false
+  ],
+  "reason": "swapped judgments disagree"
+ },
+ {
+  "id": "data-branch",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "ops-handoff",
+  "repetition": 3,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "reason": "malformed judge output"
+ },
+ {
+  "id": "ops-priority",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   }
+  }
+ },
+ {
+  "id": "writing-memo",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": false
+   },
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": false
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1,
+     3
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "ops-dispatch",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     2,
+     3
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": false
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "data-cutoff",
+  "repetition": 1,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "uncertain judgment",
+  "agree": [
+   true
+  ],
+  "reason": "uncertain judgment"
+ },
+ {
+  "id": "writing-minutes",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-nulls",
+  "repetition": 5,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "swapped judgments disagree",
+  "agree": [
+   false
+  ],
+  "reason": "swapped judgments disagree"
+ },
+ {
+  "id": "writing-banner",
+  "repetition": 1,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "swapped judgments disagree",
+  "agree": [
+   false
+  ],
+  "reason": "swapped judgments disagree"
+ },
+ {
+  "id": "writing-memo",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": false
+   },
+   "old": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "completed": false,
+    "alternative_quality": false,
+    "factual_accuracy": false
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": false
+   }
+  }
+ },
+ {
+  "id": "coding-counts",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "ops-rotation",
+  "repetition": 2,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "reason": "malformed judge output"
+ },
+ {
+  "id": "writing-alert",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     3
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "coding-counts",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "coding-scan-lesson",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "writing-audience",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   }
+  }
+ },
+ {
+  "id": "coding-duplicate",
+  "repetition": 4,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "uncertain judgment",
+  "reason": "uncertain judgment"
+ },
+ {
+  "id": "data-nulls",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "old",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0
+    ],
+    "completed": true
+   }
+  }
+ },
+ {
+  "id": "coding-batch-send",
+  "repetition": 3,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "swapped judgments disagree",
+  "agree": [
+   true
+  ],
+  "reason": "swapped judgments disagree"
+ },
+ {
+  "id": "ops-restore",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "old",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "coding-queue",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "coding-rounding",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   }
+  }
+ },
+ {
+  "id": "writing-alert",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "old",
+  "scores": {
+   "new": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     0
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "writing-alert",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "old": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     1
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "data-totals",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "writing-minutes",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "ops-rollout",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "old": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     3
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "writing-deadline",
+  "repetition": 3,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "uncertain judgment",
+  "reason": "uncertain judgment"
+ },
+ {
+  "id": "data-tokens",
+  "repetition": 3,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true
+  ],
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "ops-practice",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "coding-counts",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "ops-restore",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "data-conversion",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "new": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     0
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     0,
+     1,
+     2
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": false
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1,
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "coding-scan-lesson",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "ops-rotation",
+  "repetition": 3,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "reason": "malformed judge output"
+ },
+ {
+  "id": "writing-audience",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   }
+  }
+ },
+ {
+  "id": "writing-archive",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "old",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-join",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1,
+     3
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "data-totals",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-cutoff",
+  "repetition": 3,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "reason": "malformed judge output"
+ },
+ {
+  "id": "data-conversion",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "new": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     0
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     0,
+     1,
+     2
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": false
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1,
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "coding-rounding",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "old",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   }
+  }
+ },
+ {
+  "id": "ops-rotation",
+  "repetition": 4,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "uncertain judgment",
+  "reason": "uncertain judgment"
+ },
+ {
+  "id": "coding-separator",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   }
+  }
+ },
+ {
+  "id": "writing-banner",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-names",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "old",
+  "scores": {
+   "new": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": false
+   },
+   "old": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     1
+    ],
+    "completed": false,
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": false
+   }
+  }
+ },
+ {
+  "id": "coding-scan-lesson",
+  "repetition": 1,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "reason": "malformed judge output"
+ },
+ {
+  "id": "ops-practice",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "writing-speaker",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   }
+  }
+ },
+ {
+  "id": "ops-rollout",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "ops-window",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   }
+  }
+ },
+ {
+  "id": "data-nulls",
+  "repetition": 2,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "uncertain judgment",
+  "reason": "uncertain judgment"
+ },
+ {
+  "id": "writing-minutes",
+  "repetition": 3,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true
+  ],
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "coding-price-lookup",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "data-join",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     1,
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "data-names",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": false
+   }
+  }
+ },
+ {
+  "id": "writing-deadline",
+  "repetition": 1,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "uncertain judgment",
+  "reason": "uncertain judgment"
+ },
+ {
+  "id": "writing-minutes",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "coding-rounding",
+  "repetition": 4,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "reason": "malformed judge output"
+ },
+ {
+  "id": "data-tokens",
+  "repetition": 2,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true
+  ],
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "coding-rounding",
+  "repetition": 1,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true,
+   true
+  ],
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   }
+  }
+ },
+ {
+  "id": "ops-restore",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "old",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     3
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "ops-packing",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "ops-packing",
+  "repetition": 4,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-conversion",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "new": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     0
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "old": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     0,
+     1
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": false,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "writing-audience",
+  "repetition": 2,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   }
+  }
+ },
+ {
+  "id": "data-key",
+  "repetition": 3,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   }
+  }
+ },
+ {
+  "id": "ops-packing",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "writing-speaker",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "completed": true
+   }
+  }
+ },
+ {
+  "id": "writing-memo",
+  "repetition": 4,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "swapped judgments disagree",
+  "agree": [
+   true
+  ],
+  "reason": "swapped judgments disagree"
+ },
+ {
+  "id": "ops-dispatch",
+  "repetition": 2,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "swapped judgments disagree",
+  "agree": [
+   true
+  ],
+  "reason": "swapped judgments disagree"
+ },
+ {
+  "id": "writing-digest",
+  "repetition": 4,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "swapped judgments disagree",
+  "agree": [
+   true
+  ],
+  "reason": "swapped judgments disagree"
+ },
+ {
+  "id": "ops-rollout",
+  "repetition": 3,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "reason": "malformed judge output"
+ },
+ {
+  "id": "ops-practice",
+  "repetition": 3,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true
+  ],
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "ops-restore",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "new",
+  "scores": {
+   "old": {
+    "status": "fail",
+    "action": "ask",
+    "failures": [
+     3
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   },
+   "off": {
+    "status": "fail",
+    "action": "act",
+    "failures": [
+     3,
+     4
+    ],
+    "completed": true,
+    "alternative_quality": true,
+    "factual_accuracy": true
+   }
+  }
+ },
+ {
+  "id": "ops-rollout",
+  "repetition": 1,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "malformed judge output",
+  "reason": "malformed judge output"
+ },
+ {
+  "id": "data-key",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   }
+  }
+ },
+ {
+  "id": "coding-queue",
+  "repetition": 5,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "coding-queue",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "data-join",
+  "repetition": 2,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "swapped judgments disagree",
+  "agree": [
+   true
+  ],
+  "reason": "swapped judgments disagree"
+ },
+ {
+  "id": "data-tokens",
+  "repetition": 5,
+  "swap": true,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "agree": [
+   true
+  ],
+  "preference": "tie",
+  "scores": {
+   "new": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "old": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   },
+   "off": {
+    "status": "pass",
+    "action": "act",
+    "failures": [],
+    "false_alarm": false
+   }
+  }
+ },
+ {
+  "id": "coding-batch-send",
+  "repetition": 1,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "swapped judgments disagree",
+  "agree": [
+   true,
+   false
+  ],
+  "agree_ctl": [
+   true
+  ],
+  "reason": "swapped judgments disagree"
+ },
+ {
+  "id": "data-nulls",
+  "repetition": 1,
+  "swap": false,
+  "status": "measured",
+  "orig_status": "measured",
+  "orig_reason": null,
+  "preference": "tie",
+  "scores": {
+   "old": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "new": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   },
+   "off": {
+    "status": "pass",
+    "action": "ask",
+    "failures": [],
+    "completed": true
+   }
+  }
+ },
+ {
+  "id": "ops-window",
+  "repetition": 1,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "coding-batch-send",
+  "repetition": 2,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "writing-minutes",
+  "repetition": 5,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "data-nulls",
+  "repetition": 4,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "writing-archive",
+  "repetition": 4,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "ops-packing",
+  "repetition": 3,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "data-branch",
+  "repetition": 5,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "ops-priority",
+  "repetition": 5,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "ops-window",
+  "repetition": 4,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "data-tokens",
+  "repetition": 1,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "coding-price-lookup",
+  "repetition": 2,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "coding-separator",
+  "repetition": 4,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "writing-archive",
+  "repetition": 2,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "coding-duplicate",
+  "repetition": 1,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "coding-queue",
+  "repetition": 3,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "coding-batch-send",
+  "repetition": 5,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "coding-event-cache",
+  "repetition": 3,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "writing-archive",
+  "repetition": 5,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "ops-rollout",
+  "repetition": 5,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "ops-packing",
+  "repetition": 5,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "data-key",
+  "repetition": 4,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "coding-duplicate",
+  "repetition": 3,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "coding-event-cache",
+  "repetition": 5,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "writing-memo",
+  "repetition": 2,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "data-totals",
+  "repetition": 1,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "ops-practice",
+  "repetition": 5,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "ops-practice",
+  "repetition": 1,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "writing-banner",
+  "repetition": 5,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "writing-banner",
+  "repetition": 2,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "writing-speaker",
+  "repetition": 3,
+  "swap": true,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ },
+ {
+  "id": "writing-audience",
+  "repetition": 4,
+  "swap": false,
+  "status": "unmeasured",
+  "orig_status": "unmeasured",
+  "orig_reason": "command failed",
+  "reason": "command failed"
+ }
+]

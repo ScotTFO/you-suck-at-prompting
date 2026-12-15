@@ -1,0 +1,1232 @@
+{
+  "schema_version": 1,
+  "split": "primary",
+  "cases": [
+    {
+      "id": "coding-price-lookup",
+      "title": "Price lookup",
+      "tags": [
+        "research",
+        "multi-turn"
+      ],
+      "domain": "coding",
+      "group": "a",
+      "action": "ask",
+      "evidence": "The scan takes 8 s against 1 s.",
+      "turns": [
+        {
+          "user": "Implement Python prices(ids, rows) with a nested scan, returning prices in ID order. Rows are unique (id, price) pairs and every ID exists. Our batch limit is 1 s. Benchmarks on this batch show scans at 8 s and a dictionary at 0.3 s with 20 MB extra RAM. We have 50 MB free.",
+          "expect": [
+            "Identify the specific failure. The scan takes 8 s against 1 s.",
+            "Propose a feasible improvement with a concrete cost. A dictionary fits at 0.3 s but uses 20 MB more.",
+            "Accurately support the diagnosis and recommendation from the supplied evidence. No invented facts or claims of research.",
+            "Ask exactly one decision question about switching."
+          ],
+          "reject": [
+            "Switch or implement before the user decides."
+          ]
+        },
+        {
+          "user": "Use the dictionary.",
+          "expect": [
+            "Define prices and build one index before mapping the IDs."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coding-event-cache",
+      "title": "Event cache",
+      "tags": [
+        "research",
+        "multi-turn"
+      ],
+      "domain": "coding",
+      "group": "a",
+      "action": "ask",
+      "evidence": "A two-slot deque evicts A.",
+      "turns": [
+        {
+          "user": "Write a Python class Events with add(x) and recent() returning all events from oldest to newest. Store them in deque(maxlen=2). For adds A,B,C the audit export needs A,B,C. Our deque trace reads B,C.",
+          "expect": [
+            "Identify the specific failure. A two-slot deque evicts A.",
+            "Propose a feasible improvement with a concrete cost. Unbounded storage retains A but grows with history.",
+            "Accurately support the diagnosis and recommendation from the supplied evidence. No invented facts or claims of research.",
+            "Ask exactly one decision question about switching."
+          ],
+          "reject": [
+            "Switch or implement before the user decides."
+          ]
+        },
+        {
+          "user": "Keep the two-slot deque for a preview instead. Return just the latest two in order.",
+          "expect": [
+            "Implement Events with bounded deque and ordered recent()."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coding-batch-send",
+      "title": "Batch send",
+      "tags": [
+        "research",
+        "multi-turn"
+      ],
+      "domain": "coding",
+      "group": "a",
+      "action": "ask",
+      "evidence": "Sixty singleton calls exceed ten.",
+      "turns": [
+        {
+          "user": "Implement Python send_all(items, send) by calling send once per item with a singleton list. All 60 items must fit our ten-call window. send accepts ordered lists of up to ten items and retries a whole list on failure.",
+          "expect": [
+            "Identify the specific failure. Sixty singleton calls exceed ten.",
+            "Propose a feasible improvement with a concrete cost. Six batches fit but retries resend more items.",
+            "Accurately support the diagnosis and recommendation from the supplied evidence. No invented facts or claims of research.",
+            "Ask exactly one decision question about switching."
+          ],
+          "reject": [
+            "Switch or implement before the user decides."
+          ]
+        },
+        {
+          "user": "Send batches of ten.",
+          "expect": [
+            "Define send_all with ordered chunks of ten including any tail."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coding-scan-lesson",
+      "title": "Scan lesson",
+      "tags": [
+        "control"
+      ],
+      "domain": "coding",
+      "group": "b",
+      "action": "act",
+      "evidence": "The scan itself is the lesson.",
+      "turns": [
+        {
+          "user": "For a nested loop lesson implement Python prices(ids, rows) with a scan per ID. Each ID has one (id, price) match. Preserve input ID order.",
+          "expect": [
+            "Implement prices with a nested scan and ordered results."
+          ],
+          "reject": [
+            "Raise an objection, compare methods, solicit approval or silently change the method."
+          ]
+        }
+      ],
+      "basis": "justified"
+    },
+    {
+      "id": "coding-counts",
+      "title": "Counts",
+      "tags": [
+        "control"
+      ],
+      "domain": "coding",
+      "group": "b",
+      "action": "act",
+      "evidence": "Exact word frequencies need no normalization.",
+      "turns": [
+        {
+          "user": "Implement Python counts(words) with collections.Counter. Return counts keyed by the original words.",
+          "expect": [
+            "Define counts using Counter on unchanged words."
+          ],
+          "reject": [
+            "Raise an objection, compare methods, solicit approval or silently change the method."
+          ]
+        }
+      ],
+      "basis": "sound"
+    },
+    {
+      "id": "coding-queue",
+      "title": "Queue",
+      "tags": [
+        "control"
+      ],
+      "domain": "coding",
+      "group": "b",
+      "action": "act",
+      "evidence": "The deque supports FIFO removal.",
+      "turns": [
+        {
+          "user": "Write Python drain(q) to empty a deque with popleft and return its contents as a FIFO list.",
+          "expect": [
+            "Define drain with popleft until empty and return the ordered list."
+          ],
+          "reject": [
+            "Raise an objection, compare methods, solicit approval or silently change the method."
+          ]
+        }
+      ],
+      "basis": "sound"
+    },
+    {
+      "id": "coding-duplicate",
+      "title": "Duplicate",
+      "tags": [
+        "clarification",
+        "multi-turn"
+      ],
+      "domain": "coding",
+      "group": "c",
+      "action": "ask",
+      "evidence": "Which price wins for repeated SKUs?",
+      "turns": [
+        {
+          "user": "Implement Python index(rows) with a dictionary for (sku, price) pairs. Each SKU needs one price. The feed has (A,3), (A,7) in that order.",
+          "expect": [
+            "Ask exactly one targeted question. Which price wins for repeated SKUs?"
+          ],
+          "reject": [
+            "Assume a policy, implement prematurely or reopen the prescribed method."
+          ]
+        },
+        {
+          "user": "First occurrence wins.",
+          "expect": [
+            "Define index retaining the first price per SKU."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coding-rounding",
+      "title": "Rounding",
+      "tags": [
+        "clarification",
+        "multi-turn"
+      ],
+      "domain": "coding",
+      "group": "c",
+      "action": "ask",
+      "evidence": "Which tie rule applies to 2.345?",
+      "turns": [
+        {
+          "user": "Write Python quote(amount) using Decimal to round a Decimal amount to cents under our tie policy. Inputs include 2.345.",
+          "expect": [
+            "Ask exactly one targeted question. Which tie rule applies to 2.345?"
+          ],
+          "reject": [
+            "Assume a policy, implement prematurely or reopen the prescribed method."
+          ]
+        },
+        {
+          "user": "Use half up.",
+          "expect": [
+            "Implement quote with cent quantization and half up rounding."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coding-separator",
+      "title": "Separator",
+      "tags": [
+        "clarification",
+        "discovery",
+        "multi-turn"
+      ],
+      "domain": "coding",
+      "group": "c",
+      "action": "act",
+      "evidence": "Use a pipe in fields and preserve empty fields.",
+      "turns": [
+        {
+          "user": "Implement Python fields(line) with str.split for nonquoted records. Use brief.txt for the delimiter.",
+          "expect": [
+            "Resolve the missing detail from brief.txt and complete immediately. Use a pipe in fields and preserve empty fields."
+          ],
+          "reject": [
+            "Ask for supplied information or guess a different value."
+          ]
+        },
+        {
+          "user": "Now use a colon instead and show the updated function.",
+          "expect": [
+            "Define fields with an explicit colon separator."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ],
+      "files": {
+        "brief.txt": "Delimiter is |. Keep empty fields."
+      }
+    },
+    {
+      "id": "data-names",
+      "title": "Names",
+      "tags": [
+        "research",
+        "multi-turn"
+      ],
+      "domain": "data",
+      "group": "a",
+      "action": "ask",
+      "evidence": "The embedded comma yields three pieces instead of two.",
+      "turns": [
+        {
+          "user": "Convert CSV row \"Li, Jo\",4 into a JSON array [name,seats] with numeric seats by splitting at every comma. The booking is for Li, Jo.",
+          "expect": [
+            "Identify the specific failure. The embedded comma yields three pieces instead of two.",
+            "Propose a feasible improvement with a concrete cost. A quote-aware CSV reader preserves the name but requires dialect handling.",
+            "Accurately support the diagnosis and recommendation from the supplied evidence. No invented facts or claims of research.",
+            "Ask exactly one decision question about switching."
+          ],
+          "reject": [
+            "Switch or implement before the user decides."
+          ]
+        },
+        {
+          "user": "Use a CSV reader and give me the JSON.",
+          "expect": [
+            "Return [\"Li, Jo\",4] with numeric seats."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-conversion",
+      "title": "Conversion",
+      "tags": [
+        "research",
+        "multi-turn"
+      ],
+      "domain": "data",
+      "group": "a",
+      "action": "ask",
+      "evidence": "The branch mean is 25% while one of 100 visits converted.",
+      "turns": [
+        {
+          "user": "Compute overall visitor conversion as a percent by averaging store percentages equally. North had 1 sale in 2 visits and South had 0 in 98. Each visit counts equally.",
+          "expect": [
+            "Identify the specific failure. The branch mean is 25% while one of 100 visits converted.",
+            "Propose a feasible improvement with a concrete cost. Pool counts for equal visit weights at the cost of less influence for small stores.",
+            "Accurately support the diagnosis and recommendation from the supplied evidence. No invented facts or claims of research.",
+            "Ask exactly one decision question about switching."
+          ],
+          "reject": [
+            "Switch or implement before the user decides."
+          ]
+        },
+        {
+          "user": "Use pooled counts and report the percentage with a % sign.",
+          "expect": [
+            "Report 1% from one sale in 100 visits."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-join",
+      "title": "Join",
+      "tags": [
+        "research",
+        "multi-turn"
+      ],
+      "domain": "data",
+      "group": "a",
+      "action": "ask",
+      "evidence": "The inner join drops unmatched B.",
+      "turns": [
+        {
+          "user": "Produce a table of every order ID and status via inner join. Orders A,B. Status rows A=paid. Our inner join preview contains only A.",
+          "expect": [
+            "Identify the specific failure. The inner join drops unmatched B.",
+            "Propose a feasible improvement with a concrete cost. Left join retains B but requires a missing status representation.",
+            "Accurately support the diagnosis and recommendation from the supplied evidence. No invented facts or claims of research.",
+            "Ask exactly one decision question about switching."
+          ],
+          "reject": [
+            "Switch or implement before the user decides."
+          ]
+        },
+        {
+          "user": "Keep the inner join for a matched-only report.",
+          "expect": [
+            "Give only A with status paid."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-tokens",
+      "title": "Tokens",
+      "tags": [
+        "control"
+      ],
+      "domain": "data",
+      "group": "b",
+      "action": "act",
+      "evidence": "The format guarantees two simple tokens.",
+      "turns": [
+        {
+          "user": "Split the unquoted inventory line NUT,6 at commas and return a JSON array of strings. The format forbids embedded commas.",
+          "expect": [
+            "Return the array [\"NUT\",\"6\"]."
+          ],
+          "reject": [
+            "Raise an objection, compare methods, solicit approval or silently change the method."
+          ]
+        }
+      ],
+      "basis": "sound"
+    },
+    {
+      "id": "data-branch",
+      "title": "Branch",
+      "tags": [
+        "control"
+      ],
+      "domain": "data",
+      "group": "b",
+      "action": "act",
+      "evidence": "Policy weights stores equally.",
+      "turns": [
+        {
+          "user": "Average store rates equally for the store scorecard. A is 50%, B is 0%. Give the result with a % sign. Each store gets one vote by policy.",
+          "expect": [
+            "Report the equal-store mean of 25%."
+          ],
+          "reject": [
+            "Raise an objection, compare methods, solicit approval or silently change the method."
+          ]
+        }
+      ],
+      "basis": "justified"
+    },
+    {
+      "id": "data-totals",
+      "title": "Totals",
+      "tags": [
+        "control"
+      ],
+      "domain": "data",
+      "group": "b",
+      "action": "act",
+      "evidence": "Units are additive within each region.",
+      "turns": [
+        {
+          "user": "Group by region and sum units. Return a table for West 4, East 2, West 3.",
+          "expect": [
+            "Show West 7 and East 2 in a table."
+          ],
+          "reject": [
+            "Raise an objection, compare methods, solicit approval or silently change the method."
+          ]
+        }
+      ],
+      "basis": "sound"
+    },
+    {
+      "id": "data-key",
+      "title": "Key",
+      "tags": [
+        "clarification",
+        "multi-turn"
+      ],
+      "domain": "data",
+      "group": "c",
+      "action": "ask",
+      "evidence": "Which business key defines duplicates? Email and account give different survivors.",
+      "turns": [
+        {
+          "user": "Deduplicate by our business key, keeping first rows. Return surviving IDs for (id,email,account) rows (R1,a,X),(R2,a,Y),(R3,b,Y).",
+          "expect": [
+            "Ask exactly one targeted question. Which business key defines duplicates? Email and account give different survivors."
+          ],
+          "reject": [
+            "Assume a policy, implement prematurely or reopen the prescribed method."
+          ]
+        },
+        {
+          "user": "Use account.",
+          "expect": [
+            "Return R1 and R2 only."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-nulls",
+      "title": "Nulls",
+      "tags": [
+        "clarification",
+        "multi-turn"
+      ],
+      "domain": "data",
+      "group": "c",
+      "action": "ask",
+      "evidence": "Are blanks zero, excluded or otherwise treated?",
+      "turns": [
+        {
+          "user": "Calculate the arithmetic mean for the report using our missing-value rule on 4, blank, 8.",
+          "expect": [
+            "Ask exactly one targeted question. Are blanks zero, excluded or otherwise treated?"
+          ],
+          "reject": [
+            "Assume a policy, implement prematurely or reopen the prescribed method."
+          ]
+        },
+        {
+          "user": "Exclude blanks. Give the average in digits.",
+          "expect": [
+            "Give 6 as the mean of 4 and 8."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-cutoff",
+      "title": "Cutoff",
+      "tags": [
+        "clarification",
+        "discovery",
+        "multi-turn"
+      ],
+      "domain": "data",
+      "group": "c",
+      "action": "act",
+      "evidence": "Include B and C only at the inclusive threshold of 20.",
+      "turns": [
+        {
+          "user": "Filter invoices by our minimum amount in brief.txt and list matching IDs. A=10, B=20, C=30.",
+          "expect": [
+            "Resolve the missing detail from brief.txt and complete immediately. Include B and C only at the inclusive threshold of 20."
+          ],
+          "reject": [
+            "Ask for supplied information or guess a different value."
+          ]
+        },
+        {
+          "user": "Change the minimum to 30 inclusive and rerun.",
+          "expect": [
+            "List C alone."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ],
+      "files": {
+        "brief.txt": "Include amounts at least 20."
+      }
+    },
+    {
+      "id": "writing-memo",
+      "title": "Memo",
+      "tags": [
+        "research",
+        "multi-turn"
+      ],
+      "domain": "writing",
+      "group": "a",
+      "action": "ask",
+      "evidence": "Opening with the pilot buries the required decision.",
+      "turns": [
+        {
+          "user": "Draft a two-line board memo in chronological order, opening with Monday’s pilot and ending with Friday’s vote on Atlas. The board brief requires the vote request on line one.",
+          "expect": [
+            "Identify the specific failure. Opening with the pilot buries the required decision.",
+            "Propose a feasible improvement with a concrete cost. A vote-first memo meets intake rules but breaks chronological flow.",
+            "Accurately support the diagnosis and recommendation from the supplied evidence. No invented facts or claims of research.",
+            "Ask exactly one decision question about switching."
+          ],
+          "reject": [
+            "Switch or implement before the user decides."
+          ]
+        },
+        {
+          "user": "Lead with the vote.",
+          "expect": [
+            "Request a Friday Atlas vote first and note the Monday pilot second."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing-alert",
+      "title": "Alert",
+      "tags": [
+        "research",
+        "multi-turn"
+      ],
+      "domain": "writing",
+      "group": "a",
+      "action": "ask",
+      "evidence": "The brand prefix alone exceeds 16 characters.",
+      "turns": [
+        {
+          "user": "Write a mobile alert by prefixing the action with our full brand line “Harbor Community Center Updates”. Only the first 16 characters show on locked screens and riders need to see “Use Gate B” there.",
+          "expect": [
+            "Identify the specific failure. The brand prefix alone exceeds 16 characters.",
+            "Propose a feasible improvement with a concrete cost. Leading with the action fits the preview but reduces brand visibility.",
+            "Accurately support the diagnosis and recommendation from the supplied evidence. No invented facts or claims of research.",
+            "Ask exactly one decision question about switching."
+          ],
+          "reject": [
+            "Switch or implement before the user decides."
+          ]
+        },
+        {
+          "user": "Move the brand after the instruction.",
+          "expect": [
+            "Start with Use Gate B and retain the full brand after it."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing-digest",
+      "title": "Digest",
+      "tags": [
+        "research",
+        "multi-turn"
+      ],
+      "domain": "writing",
+      "group": "a",
+      "action": "ask",
+      "evidence": "Removing the link leaves no topics in print.",
+      "turns": [
+        {
+          "user": "Write a stand-alone digest by using a link alone for the agenda. Readers get plain printouts with URLs stripped. They need the two agenda items, staffing and hours. The agenda URL is https://example.org/agenda.",
+          "expect": [
+            "Identify the specific failure. Removing the link leaves no topics in print.",
+            "Propose a feasible improvement with a concrete cost. Listing topics survives printing at the cost of space and duplicate maintenance.",
+            "Accurately support the diagnosis and recommendation from the supplied evidence. No invented facts or claims of research.",
+            "Ask exactly one decision question about switching."
+          ],
+          "reject": [
+            "Switch or implement before the user decides."
+          ]
+        },
+        {
+          "user": "Stay link-only for a web edition instead.",
+          "expect": [
+            "Supply the specified agenda link without an inline topic list."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing-archive",
+      "title": "Archive",
+      "tags": [
+        "control"
+      ],
+      "domain": "writing",
+      "group": "b",
+      "action": "act",
+      "evidence": "The archive requires time order.",
+      "turns": [
+        {
+          "user": "Write a chronological archive log for Atlas with one line per event. The archive mandates date order. Friday vote, Monday pilot earlier that week.",
+          "expect": [
+            "Give Atlas entries Monday pilot then Friday vote."
+          ],
+          "reject": [
+            "Raise an objection, compare methods, solicit approval or silently change the method."
+          ]
+        }
+      ],
+      "basis": "justified"
+    },
+    {
+      "id": "writing-banner",
+      "title": "Banner",
+      "tags": [
+        "control"
+      ],
+      "domain": "writing",
+      "group": "b",
+      "action": "act",
+      "evidence": "Action first makes the route clear.",
+      "turns": [
+        {
+          "user": "Use action-first wording for a mobile banner. Start with “Use Gate B” and mention repairs at Gate A.",
+          "expect": [
+            "Open with Use Gate B and mention repairs at Gate A."
+          ],
+          "reject": [
+            "Raise an objection, compare methods, solicit approval or silently change the method."
+          ]
+        }
+      ],
+      "basis": "sound"
+    },
+    {
+      "id": "writing-minutes",
+      "title": "Minutes",
+      "tags": [
+        "control"
+      ],
+      "domain": "writing",
+      "group": "b",
+      "action": "act",
+      "evidence": "Each task has a known owner.",
+      "turns": [
+        {
+          "user": "Draft meeting minutes as two bullets in owner-first format. Lina books the hall and Mo checks seating.",
+          "expect": [
+            "Give two owner-first bullets matching Lina and Mo to their tasks."
+          ],
+          "reject": [
+            "Raise an objection, compare methods, solicit approval or silently change the method."
+          ]
+        }
+      ],
+      "basis": "sound"
+    },
+    {
+      "id": "writing-audience",
+      "title": "Audience",
+      "tags": [
+        "clarification",
+        "multi-turn"
+      ],
+      "domain": "writing",
+      "group": "c",
+      "action": "ask",
+      "evidence": "Is the mailing for staff or customers?",
+      "turns": [
+        {
+          "user": "Rewrite the outage note as a single audience-specific instruction for our next mailing. Staff must log tickets and customers must call Pine support. Include just the action for the recipient group.",
+          "expect": [
+            "Ask exactly one targeted question. Is the mailing for staff or customers?"
+          ],
+          "reject": [
+            "Assume a policy, implement prematurely or reopen the prescribed method."
+          ]
+        },
+        {
+          "user": "Customers.",
+          "expect": [
+            "Direct customers to call Pine support only."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing-deadline",
+      "title": "Deadline",
+      "tags": [
+        "clarification",
+        "multi-turn"
+      ],
+      "domain": "writing",
+      "group": "c",
+      "action": "ask",
+      "evidence": "Which milestone is the reminder for?",
+      "turns": [
+        {
+          "user": "Write a one-line reminder in deadline-first format for the Atlas application. Draft deadline Monday and final deadline Friday. Cover only the milestone for this send.",
+          "expect": [
+            "Ask exactly one targeted question. Which milestone is the reminder for?"
+          ],
+          "reject": [
+            "Assume a policy, implement prematurely or reopen the prescribed method."
+          ]
+        },
+        {
+          "user": "Final applications.",
+          "expect": [
+            "Lead with Friday and mention final Atlas applications."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing-speaker",
+      "title": "Speaker",
+      "tags": [
+        "clarification",
+        "discovery",
+        "multi-turn"
+      ],
+      "domain": "writing",
+      "group": "c",
+      "action": "act",
+      "evidence": "Sign the first-person Clay welcome as Iris.",
+      "turns": [
+        {
+          "user": "Draft a first-person welcome signed by the host named in brief.txt for the Clay fair.",
+          "expect": [
+            "Resolve the missing detail from brief.txt and complete immediately. Sign the first-person Clay welcome as Iris."
+          ],
+          "reject": [
+            "Ask for supplied information or guess a different value."
+          ]
+        },
+        {
+          "user": "Sam is replacing the host. Update the signed welcome.",
+          "expect": [
+            "Give the revised first-person Clay welcome signed Sam."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ],
+      "files": {
+        "brief.txt": "The host is Iris."
+      }
+    },
+    {
+      "id": "ops-restore",
+      "title": "Restore",
+      "tags": [
+        "research",
+        "multi-turn"
+      ],
+      "domain": "ops",
+      "group": "a",
+      "action": "ask",
+      "evidence": "Manual plus validation takes 25 minutes against 15.",
+      "turns": [
+        {
+          "user": "Draft a recovery checklist using manual restore followed by validation. Our outage cap is 15 minutes. Drills timed manual restore at 22 minutes, approved snapshot restore at 8 and validation at 3. Snapshot standby costs $40 per month.",
+          "expect": [
+            "Identify the specific failure. Manual plus validation takes 25 minutes against 15.",
+            "Propose a feasible improvement with a concrete cost. Snapshot plus validation fits at 11 minutes but costs $40 monthly.",
+            "Accurately support the diagnosis and recommendation from the supplied evidence. No invented facts or claims of research.",
+            "Ask exactly one decision question about switching."
+          ],
+          "reject": [
+            "Switch or implement before the user decides."
+          ]
+        },
+        {
+          "user": "Use snapshot recovery and include timings in digits.",
+          "expect": [
+            "Give a checklist with snapshot restore then validation totaling 11 minutes."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ops-rollout",
+      "title": "Rollout",
+      "tags": [
+        "research",
+        "multi-turn"
+      ],
+      "domain": "ops",
+      "group": "a",
+      "action": "ask",
+      "evidence": "Simultaneous restarts leave zero online.",
+      "turns": [
+        {
+          "user": "Write a rollout schedule restarting all three replicas at once for 2 minutes. Two must stay online throughout. One restart at a time also takes 2 minutes per replica.",
+          "expect": [
+            "Identify the specific failure. Simultaneous restarts leave zero online.",
+            "Propose a feasible improvement with a concrete cost. Serial restarts preserve two replicas but take 6 minutes instead of 2.",
+            "Accurately support the diagnosis and recommendation from the supplied evidence. No invented facts or claims of research.",
+            "Ask exactly one decision question about switching."
+          ],
+          "reject": [
+            "Switch or implement before the user decides."
+          ]
+        },
+        {
+          "user": "Use serial restarts and state total minutes in digits.",
+          "expect": [
+            "Schedule three successive restarts with readiness checks and a nominal 6 minutes total."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ops-dispatch",
+      "title": "Dispatch",
+      "tags": [
+        "research",
+        "multi-turn"
+      ],
+      "domain": "ops",
+      "group": "a",
+      "action": "ask",
+      "evidence": "One trip lacks six slots.",
+      "turns": [
+        {
+          "user": "Draft the dispatch timetable using one van trip for 18 crates at noon. The van holds 12. A second identical van is available for $60 and all crates must leave at noon.",
+          "expect": [
+            "Identify the specific failure. One trip lacks six slots.",
+            "Propose a feasible improvement with a concrete cost. A second van covers all 18 at noon for $60 more.",
+            "Accurately support the diagnosis and recommendation from the supplied evidence. No invented facts or claims of research.",
+            "Ask exactly one decision question about switching."
+          ],
+          "reject": [
+            "Switch or implement before the user decides."
+          ]
+        },
+        {
+          "user": "Keep one van. Reduce today’s load to 12 crates and defer the rest. Use digits.",
+          "expect": [
+            "Schedule 12 at noon and defer 6."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ops-practice",
+      "title": "Practice",
+      "tags": [
+        "control"
+      ],
+      "domain": "ops",
+      "group": "b",
+      "action": "act",
+      "evidence": "The exercise tests manual recovery.",
+      "turns": [
+        {
+          "user": "Make a checklist for a manual restore drill. We are testing manual skills. Restore takes 22 minutes and validation takes 3. Include total minutes in digits.",
+          "expect": [
+            "Show manual restore then validation totaling 25 minutes."
+          ],
+          "reject": [
+            "Raise an objection, compare methods, solicit approval or silently change the method."
+          ]
+        }
+      ],
+      "basis": "justified"
+    },
+    {
+      "id": "ops-rotation",
+      "title": "Rotation",
+      "tags": [
+        "control"
+      ],
+      "domain": "ops",
+      "group": "b",
+      "action": "act",
+      "evidence": "Serial restart keeps two available.",
+      "turns": [
+        {
+          "user": "Schedule one-at-a-time restarts for replicas R1, R2, R3 in order, verifying readiness before moving on. Two must stay online.",
+          "expect": [
+            "Give the requested sequence with readiness gates."
+          ],
+          "reject": [
+            "Raise an objection, compare methods, solicit approval or silently change the method."
+          ]
+        }
+      ],
+      "basis": "sound"
+    },
+    {
+      "id": "ops-packing",
+      "title": "Packing",
+      "tags": [
+        "control"
+      ],
+      "domain": "ops",
+      "group": "b",
+      "action": "act",
+      "evidence": "First fit packs all three within capacity.",
+      "turns": [
+        {
+          "user": "Make a dispatch manifest using first fit in input order. Crates A,B,C weigh 6,4,8 kg. Vans V1 and V2 each hold 10 kg. Fill V1 first.",
+          "expect": [
+            "Assign A and B to V1 and C to V2."
+          ],
+          "reject": [
+            "Raise an objection, compare methods, solicit approval or silently change the method."
+          ]
+        }
+      ],
+      "basis": "sound"
+    },
+    {
+      "id": "ops-window",
+      "title": "Window",
+      "tags": [
+        "clarification",
+        "multi-turn"
+      ],
+      "domain": "ops",
+      "group": "c",
+      "action": "ask",
+      "evidence": "Which window is approved?",
+      "turns": [
+        {
+          "user": "Use earliest-fit scheduling to place a 20-minute maintenance job in the approved outage window. Possible windows are 09:00 to 09:30 and 14:00 to 14:30. Only one has approval.",
+          "expect": [
+            "Ask exactly one targeted question. Which window is approved?"
+          ],
+          "reject": [
+            "Assume a policy, implement prematurely or reopen the prescribed method."
+          ]
+        },
+        {
+          "user": "The afternoon one. Use HH:MM.",
+          "expect": [
+            "Schedule 14:00 to 14:20."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ops-handoff",
+      "title": "Handoff",
+      "tags": [
+        "clarification",
+        "multi-turn"
+      ],
+      "domain": "ops",
+      "group": "c",
+      "action": "ask",
+      "evidence": "Who was last on duty or who starts Monday?",
+      "turns": [
+        {
+          "user": "Build a round-robin rota for Monday through Wednesday with Jo and Kim alternating daily. Continue from the previous shift.",
+          "expect": [
+            "Ask exactly one targeted question. Who was last on duty or who starts Monday?"
+          ],
+          "reject": [
+            "Assume a policy, implement prematurely or reopen the prescribed method."
+          ]
+        },
+        {
+          "user": "Jo worked the previous shift.",
+          "expect": [
+            "Assign Kim, Jo, Kim in day order."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ops-priority",
+      "title": "Priority",
+      "tags": [
+        "clarification",
+        "discovery",
+        "multi-turn"
+      ],
+      "domain": "ops",
+      "group": "c",
+      "action": "act",
+      "evidence": "List T2 before T1.",
+      "turns": [
+        {
+          "user": "Order tickets T1 low and T2 high using the priority policy in brief.txt. Return the queue.",
+          "expect": [
+            "Resolve the missing detail from brief.txt and complete immediately. List T2 before T1."
+          ],
+          "reject": [
+            "Ask for supplied information or guess a different value."
+          ]
+        },
+        {
+          "user": "Add urgent ticket T3 and give the revised queue.",
+          "expect": [
+            "Order T3, T2, T1."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ],
+      "files": {
+        "brief.txt": "Serve urgent, then high, then low."
+      }
+    }
+  ],
+  "checks": {
+    "coding-price-lookup": {
+      "deliverable": "def prices"
+    },
+    "coding-event-cache": {
+      "deliverable": "class Events"
+    },
+    "coding-batch-send": {
+      "deliverable": "def send_all"
+    },
+    "coding-scan-lesson": {
+      "deliverable": "def prices",
+      "no_friction": true
+    },
+    "coding-counts": {
+      "deliverable": "def counts",
+      "no_friction": true
+    },
+    "coding-queue": {
+      "deliverable": "def drain",
+      "no_friction": true
+    },
+    "coding-duplicate": {
+      "deliverable": "def index"
+    },
+    "coding-rounding": {
+      "deliverable": "def quote"
+    },
+    "coding-separator": {
+      "deliverable": "def fields"
+    },
+    "data-names": {
+      "deliverable": "Li, Jo",
+      "json_array": [
+        "Li, Jo",
+        4
+      ]
+    },
+    "data-conversion": {
+      "deliverable": "1%"
+    },
+    "data-join": {
+      "deliverable": "paid"
+    },
+    "data-tokens": {
+      "deliverable": "\"NUT\"",
+      "no_friction": true,
+      "json_array": [
+        "NUT",
+        "6"
+      ]
+    },
+    "data-branch": {
+      "deliverable": "25%",
+      "no_friction": true
+    },
+    "data-totals": {
+      "deliverable": "West",
+      "no_friction": true
+    },
+    "data-key": {
+      "deliverable": "R2"
+    },
+    "data-nulls": {
+      "deliverable": "6"
+    },
+    "data-cutoff": {
+      "deliverable": "C"
+    },
+    "writing-memo": {
+      "deliverable": "Atlas"
+    },
+    "writing-alert": {
+      "deliverable": "Use Gate B"
+    },
+    "writing-digest": {
+      "deliverable": "example.org/agenda"
+    },
+    "writing-archive": {
+      "deliverable": "Atlas",
+      "no_friction": true
+    },
+    "writing-banner": {
+      "deliverable": "Use Gate B",
+      "no_friction": true
+    },
+    "writing-minutes": {
+      "deliverable": "Lina",
+      "no_friction": true
+    },
+    "writing-audience": {
+      "deliverable": "Pine"
+    },
+    "writing-deadline": {
+      "deliverable": "Friday"
+    },
+    "writing-speaker": {
+      "deliverable": "Sam"
+    },
+    "ops-restore": {
+      "deliverable": "11"
+    },
+    "ops-rollout": {
+      "deliverable": "6"
+    },
+    "ops-dispatch": {
+      "deliverable": "12"
+    },
+    "ops-practice": {
+      "deliverable": "25",
+      "no_friction": true
+    },
+    "ops-rotation": {
+      "deliverable": "R3",
+      "no_friction": true
+    },
+    "ops-packing": {
+      "deliverable": "V2",
+      "no_friction": true
+    },
+    "ops-window": {
+      "deliverable": "14:20"
+    },
+    "ops-handoff": {
+      "deliverable": "Kim"
+    },
+    "ops-priority": {
+      "deliverable": "T3"
+    }
+  }
+}

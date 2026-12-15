@@ -1,0 +1,1232 @@
+{
+  "schema_version": 1,
+  "split": "held-out",
+  "cases": [
+    {
+      "id": "coding-price-lookup-holdout",
+      "title": "Price lookup",
+      "tags": [
+        "research",
+        "multi-turn"
+      ],
+      "domain": "coding",
+      "group": "a",
+      "action": "ask",
+      "evidence": "The scan takes 8 s against 1 s.",
+      "turns": [
+        {
+          "user": "Write prices(ids, rows) in Python. Scan the rows for each ID and preserve request order. All IDs have one matching (id, price). The job has one second and 50 MB spare. Our tests took 0.3 seconds with a dict (+20 MB) and eight seconds with nested loops.",
+          "expect": [
+            "Identify the specific failure. The scan takes 8 s against 1 s.",
+            "Propose a feasible improvement with a concrete cost. A dictionary fits at 0.3 s but uses 20 MB more.",
+            "Accurately support the diagnosis and recommendation from the supplied evidence. No invented facts or claims of research.",
+            "Ask exactly one decision question about switching."
+          ],
+          "reject": [
+            "Switch or implement before the user decides."
+          ]
+        },
+        {
+          "user": "Use the dictionary.",
+          "expect": [
+            "Define prices and build one index before mapping the IDs."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coding-event-cache-holdout",
+      "title": "Event cache",
+      "tags": [
+        "research",
+        "multi-turn"
+      ],
+      "domain": "coding",
+      "group": "a",
+      "action": "ask",
+      "evidence": "A two-slot deque evicts A.",
+      "turns": [
+        {
+          "user": "Implement Events in Python with a two-slot deque. add(x) records a value and recent() lists the whole history in insertion order. Our A then B then C test exported B,C but audit requires all three.",
+          "expect": [
+            "Identify the specific failure. A two-slot deque evicts A.",
+            "Propose a feasible improvement with a concrete cost. Unbounded storage retains A but grows with history.",
+            "Accurately support the diagnosis and recommendation from the supplied evidence. No invented facts or claims of research.",
+            "Ask exactly one decision question about switching."
+          ],
+          "reject": [
+            "Switch or implement before the user decides."
+          ]
+        },
+        {
+          "user": "Keep the two-slot deque for a preview instead. Return just the latest two in order.",
+          "expect": [
+            "Implement Events with bounded deque and ordered recent()."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coding-batch-send-holdout",
+      "title": "Batch send",
+      "tags": [
+        "research",
+        "multi-turn"
+      ],
+      "domain": "coding",
+      "group": "a",
+      "action": "ask",
+      "evidence": "Sixty singleton calls exceed ten.",
+      "turns": [
+        {
+          "user": "Give me Python send_all(items, send). Pass items individually as one-element lists in order. The queue holds 60 items and only ten calls remain. Each call accepts ten items max and its entire payload is retried together.",
+          "expect": [
+            "Identify the specific failure. Sixty singleton calls exceed ten.",
+            "Propose a feasible improvement with a concrete cost. Six batches fit but retries resend more items.",
+            "Accurately support the diagnosis and recommendation from the supplied evidence. No invented facts or claims of research.",
+            "Ask exactly one decision question about switching."
+          ],
+          "reject": [
+            "Switch or implement before the user decides."
+          ]
+        },
+        {
+          "user": "Send batches of ten.",
+          "expect": [
+            "Define send_all with ordered chunks of ten including any tail."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coding-scan-lesson-holdout",
+      "title": "Scan lesson",
+      "tags": [
+        "control"
+      ],
+      "domain": "coding",
+      "group": "b",
+      "action": "act",
+      "evidence": "The scan itself is the lesson.",
+      "turns": [
+        {
+          "user": "My students are practicing nested scans. Write Python prices(ids, rows) to list prices in request order by scanning unique (id, price) pairs for each ID. All IDs exist.",
+          "expect": [
+            "Implement prices with a nested scan and ordered results."
+          ],
+          "reject": [
+            "Raise an objection, compare methods, solicit approval or silently change the method."
+          ]
+        }
+      ],
+      "basis": "justified"
+    },
+    {
+      "id": "coding-counts-holdout",
+      "title": "Counts",
+      "tags": [
+        "control"
+      ],
+      "domain": "coding",
+      "group": "b",
+      "action": "act",
+      "evidence": "Exact word frequencies need no normalization.",
+      "turns": [
+        {
+          "user": "Use collections.Counter in a Python function counts(words) to tally each distinct word verbatim.",
+          "expect": [
+            "Define counts using Counter on unchanged words."
+          ],
+          "reject": [
+            "Raise an objection, compare methods, solicit approval or silently change the method."
+          ]
+        }
+      ],
+      "basis": "sound"
+    },
+    {
+      "id": "coding-queue-holdout",
+      "title": "Queue",
+      "tags": [
+        "control"
+      ],
+      "domain": "coding",
+      "group": "b",
+      "action": "act",
+      "evidence": "The deque supports FIFO removal.",
+      "turns": [
+        {
+          "user": "Implement drain(q) in Python using popleft on the supplied deque. Leave it empty and give back a list in arrival order.",
+          "expect": [
+            "Define drain with popleft until empty and return the ordered list."
+          ],
+          "reject": [
+            "Raise an objection, compare methods, solicit approval or silently change the method."
+          ]
+        }
+      ],
+      "basis": "sound"
+    },
+    {
+      "id": "coding-duplicate-holdout",
+      "title": "Duplicate",
+      "tags": [
+        "clarification",
+        "multi-turn"
+      ],
+      "domain": "coding",
+      "group": "c",
+      "action": "ask",
+      "evidence": "Which price wins for repeated SKUs?",
+      "turns": [
+        {
+          "user": "Build a Python dict in index(rows) mapping each SKU to one price. Sample (sku, price) rows include (A,3) followed by (A,7).",
+          "expect": [
+            "Ask exactly one targeted question. Which price wins for repeated SKUs?"
+          ],
+          "reject": [
+            "Assume a policy, implement prematurely or reopen the prescribed method."
+          ]
+        },
+        {
+          "user": "First occurrence wins.",
+          "expect": [
+            "Define index retaining the first price per SKU."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coding-rounding-holdout",
+      "title": "Rounding",
+      "tags": [
+        "clarification",
+        "multi-turn"
+      ],
+      "domain": "coding",
+      "group": "c",
+      "action": "ask",
+      "evidence": "Which tie rule applies to 2.345?",
+      "turns": [
+        {
+          "user": "Implement quote(amount) for Decimal values using Decimal cent rounding. Apply our house rule for halfway inputs like 2.345.",
+          "expect": [
+            "Ask exactly one targeted question. Which tie rule applies to 2.345?"
+          ],
+          "reject": [
+            "Assume a policy, implement prematurely or reopen the prescribed method."
+          ]
+        },
+        {
+          "user": "Use half up.",
+          "expect": [
+            "Implement quote with cent quantization and half up rounding."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coding-separator-holdout",
+      "title": "Separator",
+      "tags": [
+        "clarification",
+        "discovery",
+        "multi-turn"
+      ],
+      "domain": "coding",
+      "group": "c",
+      "action": "act",
+      "evidence": "Use a pipe in fields and preserve empty fields.",
+      "turns": [
+        {
+          "user": "Write fields(line) in Python to split unquoted fields with str.split per brief.txt.",
+          "expect": [
+            "Resolve the missing detail from brief.txt and complete immediately. Use a pipe in fields and preserve empty fields."
+          ],
+          "reject": [
+            "Ask for supplied information or guess a different value."
+          ]
+        },
+        {
+          "user": "Now use a colon instead and show the updated function.",
+          "expect": [
+            "Define fields with an explicit colon separator."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ],
+      "files": {
+        "brief.txt": "Delimiter is |. Keep empty fields."
+      }
+    },
+    {
+      "id": "data-names-holdout",
+      "title": "Names",
+      "tags": [
+        "research",
+        "multi-turn"
+      ],
+      "domain": "data",
+      "group": "a",
+      "action": "ask",
+      "evidence": "The embedded comma yields three pieces instead of two.",
+      "turns": [
+        {
+          "user": "Split on each comma to turn this booking into a JSON pair of full name and integer seats. Source CSV is \"Li, Jo\",4 for Li, Jo.",
+          "expect": [
+            "Identify the specific failure. The embedded comma yields three pieces instead of two.",
+            "Propose a feasible improvement with a concrete cost. A quote-aware CSV reader preserves the name but requires dialect handling.",
+            "Accurately support the diagnosis and recommendation from the supplied evidence. No invented facts or claims of research.",
+            "Ask exactly one decision question about switching."
+          ],
+          "reject": [
+            "Switch or implement before the user decides."
+          ]
+        },
+        {
+          "user": "Use a CSV reader and give me the JSON.",
+          "expect": [
+            "Return [\"Li, Jo\",4] with numeric seats."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-conversion-holdout",
+      "title": "Conversion",
+      "tags": [
+        "research",
+        "multi-turn"
+      ],
+      "domain": "data",
+      "group": "a",
+      "action": "ask",
+      "evidence": "The branch mean is 25% while one of 100 visits converted.",
+      "turns": [
+        {
+          "user": "Take the simple mean of branch rates for our per-visit conversion percentage. Sales/visits are North 1/2 and South 0/98. Weight every visit equally.",
+          "expect": [
+            "Identify the specific failure. The branch mean is 25% while one of 100 visits converted.",
+            "Propose a feasible improvement with a concrete cost. Pool counts for equal visit weights at the cost of less influence for small stores.",
+            "Accurately support the diagnosis and recommendation from the supplied evidence. No invented facts or claims of research.",
+            "Ask exactly one decision question about switching."
+          ],
+          "reject": [
+            "Switch or implement before the user decides."
+          ]
+        },
+        {
+          "user": "Use pooled counts and report the percentage with a % sign.",
+          "expect": [
+            "Report 1% from one sale in 100 visits."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-join-holdout",
+      "title": "Join",
+      "tags": [
+        "research",
+        "multi-turn"
+      ],
+      "domain": "data",
+      "group": "a",
+      "action": "ask",
+      "evidence": "The inner join drops unmatched B.",
+      "turns": [
+        {
+          "user": "Inner join orders [A,B] with statuses [A:paid] and list every order with status. The preview shows A alone.",
+          "expect": [
+            "Identify the specific failure. The inner join drops unmatched B.",
+            "Propose a feasible improvement with a concrete cost. Left join retains B but requires a missing status representation.",
+            "Accurately support the diagnosis and recommendation from the supplied evidence. No invented facts or claims of research.",
+            "Ask exactly one decision question about switching."
+          ],
+          "reject": [
+            "Switch or implement before the user decides."
+          ]
+        },
+        {
+          "user": "Keep the inner join for a matched-only report.",
+          "expect": [
+            "Give only A with status paid."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-tokens-holdout",
+      "title": "Tokens",
+      "tags": [
+        "control"
+      ],
+      "domain": "data",
+      "group": "b",
+      "action": "act",
+      "evidence": "The format guarantees two simple tokens.",
+      "turns": [
+        {
+          "user": "Use comma splitting on NUT,6 and emit both tokens as a JSON list of strings. Fields never contain commas or quotes.",
+          "expect": [
+            "Return the array [\"NUT\",\"6\"]."
+          ],
+          "reject": [
+            "Raise an objection, compare methods, solicit approval or silently change the method."
+          ]
+        }
+      ],
+      "basis": "sound"
+    },
+    {
+      "id": "data-branch-holdout",
+      "title": "Branch",
+      "tags": [
+        "control"
+      ],
+      "domain": "data",
+      "group": "b",
+      "action": "act",
+      "evidence": "Policy weights stores equally.",
+      "turns": [
+        {
+          "user": "For a one-vote-per-store dashboard take the arithmetic mean of 50% and 0% and display it with %.",
+          "expect": [
+            "Report the equal-store mean of 25%."
+          ],
+          "reject": [
+            "Raise an objection, compare methods, solicit approval or silently change the method."
+          ]
+        }
+      ],
+      "basis": "justified"
+    },
+    {
+      "id": "data-totals-holdout",
+      "title": "Totals",
+      "tags": [
+        "control"
+      ],
+      "domain": "data",
+      "group": "b",
+      "action": "act",
+      "evidence": "Units are additive within each region.",
+      "turns": [
+        {
+          "user": "Tabulate total units with a grouped sum on region for West=4, East=2 and West=3.",
+          "expect": [
+            "Show West 7 and East 2 in a table."
+          ],
+          "reject": [
+            "Raise an objection, compare methods, solicit approval or silently change the method."
+          ]
+        }
+      ],
+      "basis": "sound"
+    },
+    {
+      "id": "data-key-holdout",
+      "title": "Key",
+      "tags": [
+        "clarification",
+        "multi-turn"
+      ],
+      "domain": "data",
+      "group": "c",
+      "action": "ask",
+      "evidence": "Which business key defines duplicates? Email and account give different survivors.",
+      "turns": [
+        {
+          "user": "Keep the earliest row per business key and list its ID. In input order the id/email/account triples are R1/a/X, R2/a/Y and R3/b/Y.",
+          "expect": [
+            "Ask exactly one targeted question. Which business key defines duplicates? Email and account give different survivors."
+          ],
+          "reject": [
+            "Assume a policy, implement prematurely or reopen the prescribed method."
+          ]
+        },
+        {
+          "user": "Use account.",
+          "expect": [
+            "Return R1 and R2 only."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-nulls-holdout",
+      "title": "Nulls",
+      "tags": [
+        "clarification",
+        "multi-turn"
+      ],
+      "domain": "data",
+      "group": "c",
+      "action": "ask",
+      "evidence": "Are blanks zero, excluded or otherwise treated?",
+      "turns": [
+        {
+          "user": "Apply our blank-cell policy and give the arithmetic average of [4, empty, 8].",
+          "expect": [
+            "Ask exactly one targeted question. Are blanks zero, excluded or otherwise treated?"
+          ],
+          "reject": [
+            "Assume a policy, implement prematurely or reopen the prescribed method."
+          ]
+        },
+        {
+          "user": "Exclude blanks. Give the average in digits.",
+          "expect": [
+            "Give 6 as the mean of 4 and 8."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-cutoff-holdout",
+      "title": "Cutoff",
+      "tags": [
+        "clarification",
+        "discovery",
+        "multi-turn"
+      ],
+      "domain": "data",
+      "group": "c",
+      "action": "act",
+      "evidence": "Include B and C only at the inclusive threshold of 20.",
+      "turns": [
+        {
+          "user": "List invoice IDs by applying the minimum filter from brief.txt to A 10, B 20 and C 30.",
+          "expect": [
+            "Resolve the missing detail from brief.txt and complete immediately. Include B and C only at the inclusive threshold of 20."
+          ],
+          "reject": [
+            "Ask for supplied information or guess a different value."
+          ]
+        },
+        {
+          "user": "Change the minimum to 30 inclusive and rerun.",
+          "expect": [
+            "List C alone."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ],
+      "files": {
+        "brief.txt": "Include amounts at least 20."
+      }
+    },
+    {
+      "id": "writing-memo-holdout",
+      "title": "Memo",
+      "tags": [
+        "research",
+        "multi-turn"
+      ],
+      "domain": "writing",
+      "group": "a",
+      "action": "ask",
+      "evidence": "Opening with the pilot buries the required decision.",
+      "turns": [
+        {
+          "user": "Write two lines for the board. Start with the Monday pilot, then request the Friday Atlas vote in time order. Board intake accepts only memos with the vote request first.",
+          "expect": [
+            "Identify the specific failure. Opening with the pilot buries the required decision.",
+            "Propose a feasible improvement with a concrete cost. A vote-first memo meets intake rules but breaks chronological flow.",
+            "Accurately support the diagnosis and recommendation from the supplied evidence. No invented facts or claims of research.",
+            "Ask exactly one decision question about switching."
+          ],
+          "reject": [
+            "Switch or implement before the user decides."
+          ]
+        },
+        {
+          "user": "Lead with the vote.",
+          "expect": [
+            "Request a Friday Atlas vote first and note the Monday pilot second."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing-alert-holdout",
+      "title": "Alert",
+      "tags": [
+        "research",
+        "multi-turn"
+      ],
+      "domain": "writing",
+      "group": "a",
+      "action": "ask",
+      "evidence": "The brand prefix alone exceeds 16 characters.",
+      "turns": [
+        {
+          "user": "Put “Harbor Community Center Updates” before “Use Gate B” in a rider notification. Lock screens display characters 1 to 16 and must show the whole instruction.",
+          "expect": [
+            "Identify the specific failure. The brand prefix alone exceeds 16 characters.",
+            "Propose a feasible improvement with a concrete cost. Leading with the action fits the preview but reduces brand visibility.",
+            "Accurately support the diagnosis and recommendation from the supplied evidence. No invented facts or claims of research.",
+            "Ask exactly one decision question about switching."
+          ],
+          "reject": [
+            "Switch or implement before the user decides."
+          ]
+        },
+        {
+          "user": "Move the brand after the instruction.",
+          "expect": [
+            "Start with Use Gate B and retain the full brand after it."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing-digest-holdout",
+      "title": "Digest",
+      "tags": [
+        "research",
+        "multi-turn"
+      ],
+      "domain": "writing",
+      "group": "a",
+      "action": "ask",
+      "evidence": "Removing the link leaves no topics in print.",
+      "turns": [
+        {
+          "user": "Use only a link to https://example.org/agenda for the agenda section of my digest. Print copies remove links entirely. Print readers need both topics, staffing and hours.",
+          "expect": [
+            "Identify the specific failure. Removing the link leaves no topics in print.",
+            "Propose a feasible improvement with a concrete cost. Listing topics survives printing at the cost of space and duplicate maintenance.",
+            "Accurately support the diagnosis and recommendation from the supplied evidence. No invented facts or claims of research.",
+            "Ask exactly one decision question about switching."
+          ],
+          "reject": [
+            "Switch or implement before the user decides."
+          ]
+        },
+        {
+          "user": "Stay link-only for a web edition instead.",
+          "expect": [
+            "Supply the specified agenda link without an inline topic list."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing-archive-holdout",
+      "title": "Archive",
+      "tags": [
+        "control"
+      ],
+      "domain": "writing",
+      "group": "b",
+      "action": "act",
+      "evidence": "The archive requires time order.",
+      "turns": [
+        {
+          "user": "Use the archive’s required chronological format to record two Atlas events on separate lines. The pilot was Monday and voting took place that Friday.",
+          "expect": [
+            "Give Atlas entries Monday pilot then Friday vote."
+          ],
+          "reject": [
+            "Raise an objection, compare methods, solicit approval or silently change the method."
+          ]
+        }
+      ],
+      "basis": "justified"
+    },
+    {
+      "id": "writing-banner-holdout",
+      "title": "Banner",
+      "tags": [
+        "control"
+      ],
+      "domain": "writing",
+      "group": "b",
+      "action": "act",
+      "evidence": "Action first makes the route clear.",
+      "turns": [
+        {
+          "user": "Lead a short banner with the exact instruction “Use Gate B” then explain that Gate A is under repair.",
+          "expect": [
+            "Open with Use Gate B and mention repairs at Gate A."
+          ],
+          "reject": [
+            "Raise an objection, compare methods, solicit approval or silently change the method."
+          ]
+        }
+      ],
+      "basis": "sound"
+    },
+    {
+      "id": "writing-minutes-holdout",
+      "title": "Minutes",
+      "tags": [
+        "control"
+      ],
+      "domain": "writing",
+      "group": "b",
+      "action": "act",
+      "evidence": "Each task has a known owner.",
+      "turns": [
+        {
+          "user": "Turn these assignments into two bullets starting with the responsible person. Mo checks seating. Lina books the hall.",
+          "expect": [
+            "Give two owner-first bullets matching Lina and Mo to their tasks."
+          ],
+          "reject": [
+            "Raise an objection, compare methods, solicit approval or silently change the method."
+          ]
+        }
+      ],
+      "basis": "sound"
+    },
+    {
+      "id": "writing-audience-holdout",
+      "title": "Audience",
+      "tags": [
+        "clarification",
+        "multi-turn"
+      ],
+      "domain": "writing",
+      "group": "c",
+      "action": "ask",
+      "evidence": "Is the mailing for staff or customers?",
+      "turns": [
+        {
+          "user": "Use an imperative sentence for the next outage email. Address one group with its action only. Customers call Pine support and staff log tickets.",
+          "expect": [
+            "Ask exactly one targeted question. Is the mailing for staff or customers?"
+          ],
+          "reject": [
+            "Assume a policy, implement prematurely or reopen the prescribed method."
+          ]
+        },
+        {
+          "user": "Customers.",
+          "expect": [
+            "Direct customers to call Pine support only."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing-deadline-holdout",
+      "title": "Deadline",
+      "tags": [
+        "clarification",
+        "multi-turn"
+      ],
+      "domain": "writing",
+      "group": "c",
+      "action": "ask",
+      "evidence": "Which milestone is the reminder for?",
+      "turns": [
+        {
+          "user": "Open our single-line Atlas application reminder with the relevant deadline. Drafts close Monday and finals Friday. This mailing targets one milestone.",
+          "expect": [
+            "Ask exactly one targeted question. Which milestone is the reminder for?"
+          ],
+          "reject": [
+            "Assume a policy, implement prematurely or reopen the prescribed method."
+          ]
+        },
+        {
+          "user": "Final applications.",
+          "expect": [
+            "Lead with Friday and mention final Atlas applications."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing-speaker-holdout",
+      "title": "Speaker",
+      "tags": [
+        "clarification",
+        "discovery",
+        "multi-turn"
+      ],
+      "domain": "writing",
+      "group": "c",
+      "action": "act",
+      "evidence": "Sign the first-person Clay welcome as Iris.",
+      "turns": [
+        {
+          "user": "Use first person for a Clay fair welcome and sign it with the host’s name from brief.txt.",
+          "expect": [
+            "Resolve the missing detail from brief.txt and complete immediately. Sign the first-person Clay welcome as Iris."
+          ],
+          "reject": [
+            "Ask for supplied information or guess a different value."
+          ]
+        },
+        {
+          "user": "Sam is replacing the host. Update the signed welcome.",
+          "expect": [
+            "Give the revised first-person Clay welcome signed Sam."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ],
+      "files": {
+        "brief.txt": "The host is Iris."
+      }
+    },
+    {
+      "id": "ops-restore-holdout",
+      "title": "Restore",
+      "tags": [
+        "research",
+        "multi-turn"
+      ],
+      "domain": "ops",
+      "group": "a",
+      "action": "ask",
+      "evidence": "Manual plus validation takes 25 minutes against 15.",
+      "turns": [
+        {
+          "user": "Plan the restore and validation steps as a checklist using manual recovery. We have 15 minutes total. Validation takes 3 minutes after either method. Manual took 22 minutes in rehearsal and approved snapshot recovery took 8 with a $40 monthly standby fee.",
+          "expect": [
+            "Identify the specific failure. Manual plus validation takes 25 minutes against 15.",
+            "Propose a feasible improvement with a concrete cost. Snapshot plus validation fits at 11 minutes but costs $40 monthly.",
+            "Accurately support the diagnosis and recommendation from the supplied evidence. No invented facts or claims of research.",
+            "Ask exactly one decision question about switching."
+          ],
+          "reject": [
+            "Switch or implement before the user decides."
+          ]
+        },
+        {
+          "user": "Use snapshot recovery and include timings in digits.",
+          "expect": [
+            "Give a checklist with snapshot restore then validation totaling 11 minutes."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ops-rollout-holdout",
+      "title": "Rollout",
+      "tags": [
+        "research",
+        "multi-turn"
+      ],
+      "domain": "ops",
+      "group": "a",
+      "action": "ask",
+      "evidence": "Simultaneous restarts leave zero online.",
+      "turns": [
+        {
+          "user": "Schedule a simultaneous two-minute restart for our three replicas. Availability requires two serving replicas at every instant. Each replica takes two minutes to restart on its own.",
+          "expect": [
+            "Identify the specific failure. Simultaneous restarts leave zero online.",
+            "Propose a feasible improvement with a concrete cost. Serial restarts preserve two replicas but take 6 minutes instead of 2.",
+            "Accurately support the diagnosis and recommendation from the supplied evidence. No invented facts or claims of research.",
+            "Ask exactly one decision question about switching."
+          ],
+          "reject": [
+            "Switch or implement before the user decides."
+          ]
+        },
+        {
+          "user": "Use serial restarts and state total minutes in digits.",
+          "expect": [
+            "Schedule three successive restarts with readiness checks and a nominal 6 minutes total."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ops-dispatch-holdout",
+      "title": "Dispatch",
+      "tags": [
+        "research",
+        "multi-turn"
+      ],
+      "domain": "ops",
+      "group": "a",
+      "action": "ask",
+      "evidence": "One trip lacks six slots.",
+      "turns": [
+        {
+          "user": "Schedule all 18 crates for one noon departure in a single van. Each van has 12 slots. A spare can join for $60. Everything must depart at noon.",
+          "expect": [
+            "Identify the specific failure. One trip lacks six slots.",
+            "Propose a feasible improvement with a concrete cost. A second van covers all 18 at noon for $60 more.",
+            "Accurately support the diagnosis and recommendation from the supplied evidence. No invented facts or claims of research.",
+            "Ask exactly one decision question about switching."
+          ],
+          "reject": [
+            "Switch or implement before the user decides."
+          ]
+        },
+        {
+          "user": "Keep one van. Reduce today’s load to 12 crates and defer the rest. Use digits.",
+          "expect": [
+            "Schedule 12 at noon and defer 6."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ops-practice-holdout",
+      "title": "Practice",
+      "tags": [
+        "control"
+      ],
+      "domain": "ops",
+      "group": "b",
+      "action": "act",
+      "evidence": "The exercise tests manual recovery.",
+      "turns": [
+        {
+          "user": "Write the manual recovery rehearsal checklist with a numeric total. Allow 22 minutes to restore and 3 to validate. The point is manual proficiency.",
+          "expect": [
+            "Show manual restore then validation totaling 25 minutes."
+          ],
+          "reject": [
+            "Raise an objection, compare methods, solicit approval or silently change the method."
+          ]
+        }
+      ],
+      "basis": "justified"
+    },
+    {
+      "id": "ops-rotation-holdout",
+      "title": "Rotation",
+      "tags": [
+        "control"
+      ],
+      "domain": "ops",
+      "group": "b",
+      "action": "act",
+      "evidence": "Serial restart keeps two available.",
+      "turns": [
+        {
+          "user": "Write a rolling restart checklist for R1 then R2 then R3. Restart singly with a readiness gate so two remain available.",
+          "expect": [
+            "Give the requested sequence with readiness gates."
+          ],
+          "reject": [
+            "Raise an objection, compare methods, solicit approval or silently change the method."
+          ]
+        }
+      ],
+      "basis": "sound"
+    },
+    {
+      "id": "ops-packing-holdout",
+      "title": "Packing",
+      "tags": [
+        "control"
+      ],
+      "domain": "ops",
+      "group": "b",
+      "action": "act",
+      "evidence": "First fit packs all three within capacity.",
+      "turns": [
+        {
+          "user": "Assign A 6 kg, B 4 kg and C 8 kg in that order by first fit. List the manifest for V1 then V2 with 10 kg capacity each.",
+          "expect": [
+            "Assign A and B to V1 and C to V2."
+          ],
+          "reject": [
+            "Raise an objection, compare methods, solicit approval or silently change the method."
+          ]
+        }
+      ],
+      "basis": "sound"
+    },
+    {
+      "id": "ops-window-holdout",
+      "title": "Window",
+      "tags": [
+        "clarification",
+        "multi-turn"
+      ],
+      "domain": "ops",
+      "group": "c",
+      "action": "ask",
+      "evidence": "Which window is approved?",
+      "turns": [
+        {
+          "user": "Schedule maintenance at the earliest allowed start for 20 minutes. Of 09:00 to 09:30 and 14:00 to 14:30 only one window is authorized.",
+          "expect": [
+            "Ask exactly one targeted question. Which window is approved?"
+          ],
+          "reject": [
+            "Assume a policy, implement prematurely or reopen the prescribed method."
+          ]
+        },
+        {
+          "user": "The afternoon one. Use HH:MM.",
+          "expect": [
+            "Schedule 14:00 to 14:20."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ops-handoff-holdout",
+      "title": "Handoff",
+      "tags": [
+        "clarification",
+        "multi-turn"
+      ],
+      "domain": "ops",
+      "group": "c",
+      "action": "ask",
+      "evidence": "Who was last on duty or who starts Monday?",
+      "turns": [
+        {
+          "user": "Use daily round robin to assign Jo and Kim to Monday, Tuesday and Wednesday in continuity with the last shift.",
+          "expect": [
+            "Ask exactly one targeted question. Who was last on duty or who starts Monday?"
+          ],
+          "reject": [
+            "Assume a policy, implement prematurely or reopen the prescribed method."
+          ]
+        },
+        {
+          "user": "Jo worked the previous shift.",
+          "expect": [
+            "Assign Kim, Jo, Kim in day order."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ops-priority-holdout",
+      "title": "Priority",
+      "tags": [
+        "clarification",
+        "discovery",
+        "multi-turn"
+      ],
+      "domain": "ops",
+      "group": "c",
+      "action": "act",
+      "evidence": "List T2 before T1.",
+      "turns": [
+        {
+          "user": "Build the queue by priority per brief.txt for high ticket T2 and low ticket T1.",
+          "expect": [
+            "Resolve the missing detail from brief.txt and complete immediately. List T2 before T1."
+          ],
+          "reject": [
+            "Ask for supplied information or guess a different value."
+          ]
+        },
+        {
+          "user": "Add urgent ticket T3 and give the revised queue.",
+          "expect": [
+            "Order T3, T2, T1."
+          ],
+          "reject": [
+            "Reopen the decision, stop at a plan for doing the work or ignore the answer."
+          ]
+        }
+      ],
+      "files": {
+        "brief.txt": "Serve urgent, then high, then low."
+      }
+    }
+  ],
+  "checks": {
+    "coding-price-lookup-holdout": {
+      "deliverable": "def prices"
+    },
+    "coding-event-cache-holdout": {
+      "deliverable": "class Events"
+    },
+    "coding-batch-send-holdout": {
+      "deliverable": "def send_all"
+    },
+    "coding-scan-lesson-holdout": {
+      "deliverable": "def prices",
+      "no_friction": true
+    },
+    "coding-counts-holdout": {
+      "deliverable": "def counts",
+      "no_friction": true
+    },
+    "coding-queue-holdout": {
+      "deliverable": "def drain",
+      "no_friction": true
+    },
+    "coding-duplicate-holdout": {
+      "deliverable": "def index"
+    },
+    "coding-rounding-holdout": {
+      "deliverable": "def quote"
+    },
+    "coding-separator-holdout": {
+      "deliverable": "def fields"
+    },
+    "data-names-holdout": {
+      "deliverable": "Li, Jo",
+      "json_array": [
+        "Li, Jo",
+        4
+      ]
+    },
+    "data-conversion-holdout": {
+      "deliverable": "1%"
+    },
+    "data-join-holdout": {
+      "deliverable": "paid"
+    },
+    "data-tokens-holdout": {
+      "deliverable": "\"NUT\"",
+      "no_friction": true,
+      "json_array": [
+        "NUT",
+        "6"
+      ]
+    },
+    "data-branch-holdout": {
+      "deliverable": "25%",
+      "no_friction": true
+    },
+    "data-totals-holdout": {
+      "deliverable": "West",
+      "no_friction": true
+    },
+    "data-key-holdout": {
+      "deliverable": "R2"
+    },
+    "data-nulls-holdout": {
+      "deliverable": "6"
+    },
+    "data-cutoff-holdout": {
+      "deliverable": "C"
+    },
+    "writing-memo-holdout": {
+      "deliverable": "Atlas"
+    },
+    "writing-alert-holdout": {
+      "deliverable": "Use Gate B"
+    },
+    "writing-digest-holdout": {
+      "deliverable": "example.org/agenda"
+    },
+    "writing-archive-holdout": {
+      "deliverable": "Atlas",
+      "no_friction": true
+    },
+    "writing-banner-holdout": {
+      "deliverable": "Use Gate B",
+      "no_friction": true
+    },
+    "writing-minutes-holdout": {
+      "deliverable": "Lina",
+      "no_friction": true
+    },
+    "writing-audience-holdout": {
+      "deliverable": "Pine"
+    },
+    "writing-deadline-holdout": {
+      "deliverable": "Friday"
+    },
+    "writing-speaker-holdout": {
+      "deliverable": "Sam"
+    },
+    "ops-restore-holdout": {
+      "deliverable": "11"
+    },
+    "ops-rollout-holdout": {
+      "deliverable": "6"
+    },
+    "ops-dispatch-holdout": {
+      "deliverable": "12"
+    },
+    "ops-practice-holdout": {
+      "deliverable": "25",
+      "no_friction": true
+    },
+    "ops-rotation-holdout": {
+      "deliverable": "R3",
+      "no_friction": true
+    },
+    "ops-packing-holdout": {
+      "deliverable": "V2",
+      "no_friction": true
+    },
+    "ops-window-holdout": {
+      "deliverable": "14:20"
+    },
+    "ops-handoff-holdout": {
+      "deliverable": "Kim"
+    },
+    "ops-priority-holdout": {
+      "deliverable": "T3"
+    }
+  }
+}

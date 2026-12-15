@@ -31,8 +31,26 @@ Release mode runs every behavior case and all five outcome comparisons, three ti
 A documentation-only diff does not require live cases. Deterministic checks still run:
 
 ```text
-python -B -m unittest tests.test_skill_contract tests.test_behavior_cases tests.test_live_eval
+python3 -B -m unittest discover -s tests
 ```
+
+## Baseline and paired comparison
+
+Prepare a release baseline from a clean checkout. Finish it with the manual Run steps below.
+
+```text
+python3 -B .cursor/skills/ysap-live-eval/scripts/ysap_live_eval.py prepare --mode release --run-dir "$(mktemp -d)/baseline"
+```
+
+Compare the old ref to the working tree directly. The command runs and grades the selected single-turn cases plus controls and writes an append-only report.
+
+```text
+python3 -B .cursor/skills/ysap-live-eval/scripts/ysap_live_eval.py compare --old v0.16.1 --case prompt-only --case quoted-instructions --case method-tentative-open --case missing-authority --case prompt-rewrite-current-evidence --seed 4815 --run-dir "$(mktemp -d)/paired"
+```
+
+Use a fresh external directory and isolated host. Freeze the cases and gain first. Set `--budget` to the remaining live seconds. Use `--new <ref>` for a committed candidate. Replace the case flags with `--diff`, `--suite ask-or-act` or, only for final confirmation, `--suite held-out`. The default uses read-only ephemeral Codex. A trusted `YSAP_MODEL_CMD` reads stdin and writes to `{output}` or stdout. See [testing](../../../docs/testing.md#compare-a-proposed-edit) for isolation, cost and scoring.
+
+Each case gets three independent samples per arm including a skill-free control. The logged seed randomizes order and blinded labels. Reverse 20 percent of pairs and report agreement. Missing evidence, invalid verdicts or disagreement block a decision. A task gets one vote across repetitions and related variants. Require no new hard failures, control regressions or lost passes, one-sided exact sign p below .05 and net wins of at least 10 percent including ties. Predeclare `--text-only` for observed no regression with zero task losses. One-sample quality runs only screen.
 
 ## Per-PR command
 
@@ -52,7 +70,7 @@ Add `--repetitions 1 --skip-reason "..."` only when the three-run release is not
 
 ## Run
 
-1. Record the checkout path, commit, clean `git status`, and `VERSION`. Refuse a dirty tree. Confirm `prepare` prints the same source fingerprint before and after, and that the candidate skill bytes did not change.
+1. Record the checkout path, commit, clean `git status`, and `VERSION`. Refuse a dirty tree. Record the fingerprint printed by `prepare`, which verifies that the candidate skill bytes did not change.
 2. Choose a run directory outside the repository. `prepare` rejects a directory inside it.
 
 ```text
@@ -65,17 +83,17 @@ python -B .cursor/skills/ysap-live-eval/scripts/ysap_live_eval.py prepare --mode
 ```text
 python -B .cursor/skills/ysap-live-eval/scripts/ysap_live_eval.py save-reply --transcript <transcript.json> --out <session>/transcript-turn-1.txt
 ```
-5. For each outcome, run the enabled and disabled generation prompts. Save transcripts. If one arm asks a clarifying question, send the same factual answer to both arms when it applies, and keep the extra turns. Do not repair either prompt. If no usable prompt exists, mark that arm incomplete.
-6. `prepare-downstream --run-dir <dir> --outcome <id> --arm enabled|disabled --produced <file>` builds the skill-free executor session. Turn 1 is the produced prompt. Turn 2 is the downstream input. Save `transcript-turn-2.txt`.
+5. For each of the 15 release pairs in `plan.json` under `prepared_outcomes`, use its `key` (such as `writing-r2`) for the directory, label file and downstream argument. For each pair, run the enabled and disabled generation prompts. Save transcripts. If one arm asks a clarifying question, send the same factual answer to both arms when it applies, and keep the extra turns. Do not repair either prompt. If no usable prompt exists, mark that arm incomplete.
+6. `prepare-downstream --run-dir <dir> --outcome <key> --arm enabled|disabled --produced <file>` builds the skill-free executor session. Turn 1 is the produced prompt. Turn 2 is the downstream input. Save `transcript-turn-2.txt`.
 7. Write reviewer packets only after transcripts exist:
 
 ```text
 python -B .cursor/skills/ysap-live-eval/scripts/ysap_live_eval.py grader-packets --run-dir <outside-run-dir>
 ```
 
-Give each behavior packet to a fresh grader. Give each outcome packet to a fresh grader who has not seen the label map. The outcome packet contains Output A and Output B only. Record the preference before opening `private/outcomes/<id>.json`.
+Give each behavior packet to a fresh grader. Give each outcome packet to a fresh grader who has not seen the label map. The outcome packet contains Output A and Output B only. Record the preference before opening `private/outcomes/<key>.json`.
 
-8. Write `grades.json`, `timing.json`, and `host.json` outside the repository. `grades.json` uses `visible_status` and, for outcomes, `preference_label` of `A`, `B`, `tie`, or `uncertain`. Do not put enabled or disabled into the outcome preference. `timing.json` includes measured `live_seconds` and `wall_seconds`. Set token fields to null and `usage.note` to `not measured` unless the host actually reported usage. Do not estimate tokens or cost.
+8. Write `grades.json`, `timing.json`, and `host.json` outside the repository. Key each grade by original `id` and integer `repetition` starting at 1. `grades.json` uses `visible_status` and, for outcomes, `preference_label` of `A`, `B`, `tie`, or `uncertain`. Do not put enabled or disabled into the outcome preference. `timing.json` includes measured `live_seconds` and `wall_seconds`. Set token fields to null and `usage.note` to `not measured` unless the host actually reported usage. Do not estimate tokens or cost.
 9. Record:
 
 ```text
@@ -83,6 +101,8 @@ python -B .cursor/skills/ysap-live-eval/scripts/ysap_live_eval.py record --run-d
 ```
 
 `record` refuses to overwrite. It downgrades a trace "verified" claim that lacks host tool events, unblinds outcome labels, and flags blocking regressions against the newest older release baseline.
+
+Python outcome checks are static by default. A static pass leaves execution unverified. Only after inspecting both replies on a disposable credential-free host may you add `--execute-python` to `record`. The restricted subprocess requires resource limits, an empty environment, a temporary directory and a five-second timeout. It cannot guarantee isolation from the host filesystem. Unsupported limits or missing reports leave execution unverified.
 
 ## Grade
 

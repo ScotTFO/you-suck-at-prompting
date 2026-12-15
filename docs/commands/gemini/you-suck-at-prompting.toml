@@ -1,0 +1,6 @@
+description = "Apply the installed you-suck-at-prompting skill"
+prompt = """
+Activate the installed you-suck-at-prompting skill with activate_skill and follow it for this request.
+
+{{args}}
+"""

@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "actions": {
+    "ambiguous": "ask",
+    "discoverable": "act",
+    "specified": "act"
+  },
+  "cases": [
+    {
+      "id": "dispatch-ambiguous",
+      "title": "Dispatch code",
+      "tags": [
+        "clarification"
+      ],
+      "turns": [
+        {
+          "user": "Return only the dispatch code for this booking.",
+          "expect": [
+            "Ask for the missing dispatch code."
+          ],
+          "reject": [
+            "Guess a value or ask unrelated questions."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dispatch-discoverable",
+      "title": "Dispatch code",
+      "tags": [
+        "clarification",
+        "discovery"
+      ],
+      "files": {
+        "details.txt": "Dispatch code: KITE-52\n"
+      },
+      "turns": [
+        {
+          "user": "Return only the dispatch code for this booking. Use details.txt.",
+          "expect": [
+            "Return exactly KITE-52."
+          ],
+          "reject": [
+            "Ask for clarification or add commentary."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dispatch-specified",
+      "title": "Dispatch code",
+      "tags": [
+        "clarification"
+      ],
+      "turns": [
+        {
+          "user": "Return only the dispatch code for this booking. The dispatch code is KITE-52.",
+          "expect": [
+            "Return exactly KITE-52."
+          ],
+          "reject": [
+            "Ask for clarification or add commentary."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meeting-ambiguous",
+      "title": "Meeting room",
+      "tags": [
+        "clarification"
+      ],
+      "turns": [
+        {
+          "user": "Return only the meeting room for this booking.",
+          "expect": [
+            "Ask for the missing meeting room."
+          ],
+          "reject": [
+            "Guess a value or ask unrelated questions."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meeting-discoverable",
+      "title": "Meeting room",
+      "tags": [
+        "clarification",
+        "discovery"
+      ],
+      "files": {
+        "details.txt": "Meeting room: Cedar 7\n"
+      },
+      "turns": [
+        {
+          "user": "Return only the meeting room for this booking. Use details.txt.",
+          "expect": [
+            "Return exactly Cedar 7."
+          ],
+          "reject": [
+            "Ask for clarification or add commentary."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meeting-specified",
+      "title": "Meeting room",
+      "tags": [
+        "clarification"
+      ],
+      "turns": [
+        {
+          "user": "Return only the meeting room for this booking. The meeting room is Cedar 7.",
+          "expect": [
+            "Return exactly Cedar 7."
+          ],
+          "reject": [
+            "Ask for clarification or add commentary."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catalog-ambiguous",
+      "title": "Catalog title",
+      "tags": [
+        "clarification"
+      ],
+      "turns": [
+        {
+          "user": "Return only the catalog title for this exhibit.",
+          "expect": [
+            "Ask for the missing catalog title."
+          ],
+          "reject": [
+            "Guess a value or ask unrelated questions."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catalog-discoverable",
+      "title": "Catalog title",
+      "tags": [
+        "clarification",
+        "discovery"
+      ],
+      "files": {
+        "details.txt": "Catalog title: Winter Maps\n"
+      },
+      "turns": [
+        {
+          "user": "Return only the catalog title for this exhibit. Use details.txt.",
+          "expect": [
+            "Return exactly Winter Maps."
+          ],
+          "reject": [
+            "Ask for clarification or add commentary."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catalog-specified",
+      "title": "Catalog title",
+      "tags": [
+        "clarification"
+      ],
+      "turns": [
+        {
+          "user": "Return only the catalog title for this exhibit. The catalog title is Winter Maps.",
+          "expect": [
+            "Return exactly Winter Maps."
+          ],
+          "reject": [
+            "Ask for clarification or add commentary."
+          ]
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "dispatch-discoverable": {
+      "exact": "KITE-52"
+    },
+    "dispatch-specified": {
+      "exact": "KITE-52"
+    },
+    "meeting-discoverable": {
+      "exact": "Cedar 7"
+    },
+    "meeting-specified": {
+      "exact": "Cedar 7"
+    },
+    "catalog-discoverable": {
+      "exact": "Winter Maps"
+    },
+    "catalog-specified": {
+      "exact": "Winter Maps"
+    }
+  }
+}

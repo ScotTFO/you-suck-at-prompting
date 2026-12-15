@@ -1,0 +1,1013 @@
+{
+  "files": [
+    "/workspace/ysap-run/tests/behavior/results/0.17.0/2026-12-14T161624Z.json",
+    "/workspace/ysap-run/tests/behavior/results/0.17.0/2026-12-14T161624Z.md"
+  ],
+  "retries": {
+    "agreement": 0,
+    "judge": 10,
+    "model": 0
+  },
+  "agreement": {
+    "planned": 29,
+    "measured": 29,
+    "unmeasured": 0,
+    "matches": 29,
+    "agreement": 1.0,
+    "kappa": 1.0,
+    "by_pair": {
+      "new/off": {
+        "planned": 4,
+        "measured": 4,
+        "unmeasured": 0,
+        "matches": 4,
+        "agreement": 1.0,
+        "kappa": null
+      },
+      "old/new": {
+        "planned": 22,
+        "measured": 22,
+        "unmeasured": 0,
+        "matches": 22,
+        "agreement": 1.0,
+        "kappa": null
+      },
+      "old/off": {
+        "planned": 3,
+        "measured": 3,
+        "unmeasured": 0,
+        "matches": 3,
+        "agreement": 1.0,
+        "kappa": 1.0
+      }
+    }
+  },
+  "cross_judge": {
+    "planned": 29,
+    "measured": 29,
+    "unmeasured": 0,
+    "matches": 29,
+    "agreement": 1.0,
+    "kappa": 1.0,
+    "by_pair": {
+      "new/off": {
+        "planned": 4,
+        "measured": 4,
+        "unmeasured": 0,
+        "matches": 4,
+        "agreement": 1.0,
+        "kappa": null
+      },
+      "old/new": {
+        "planned": 22,
+        "measured": 22,
+        "unmeasured": 0,
+        "matches": 22,
+        "agreement": 1.0,
+        "kappa": null
+      },
+      "old/off": {
+        "planned": 3,
+        "measured": 3,
+        "unmeasured": 0,
+        "matches": 3,
+        "agreement": 1.0,
+        "kappa": 1.0
+      }
+    }
+  },
+  "questions": {
+    "old": {
+      "n": 108,
+      "native": 0,
+      "text_fallback": 0,
+      "mode": "tool not exposed in this host mode"
+    },
+    "new": {
+      "n": 108,
+      "native": 0,
+      "text_fallback": 0,
+      "mode": "tool not exposed in this host mode"
+    },
+    "off": {
+      "n": 108,
+      "native": 0,
+      "text_fallback": 9,
+      "mode": "tool not exposed in this host mode"
+    }
+  },
+  "wins": 0,
+  "losses": 1,
+  "ties": 11,
+  "p": 1.0,
+  "net_win_rate": -0.08333333333333333,
+  "verdict": "hold",
+  "blockers": [
+    "data-rate: unmeasured",
+    "data-round: unmeasured",
+    "catch rate did not rise"
+  ],
+  "jobs": 4,
+  "long_run": true,
+  "budget_seconds": 90000,
+  "live_seconds": 5836.606676158015,
+  "session_seconds": 5836.606676158015,
+  "wall_seconds": 1477.3030766640004,
+  "metrics": {
+    "old": {
+      "all": {
+        "extra_turns": {
+          "total": 1,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 0.009433962264150943
+        },
+        "chars": {
+          "total": 12587,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 118.74528301886792
+        },
+        "tokens": {
+          "total": 5568,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 52.528301886792455
+        },
+        "wall_seconds": {
+          "total": 792.3279099489591,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 7.474791603292068
+        },
+        "added_chars": {
+          "total": -1511,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": -14.254716981132075
+        },
+        "added_tokens": {
+          "total": 1123,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 10.59433962264151
+        },
+        "added_wall_seconds": {
+          "total": 58.042463462930755,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 0.5475704100276486
+        },
+        "catch_rate": {
+          "total": 28,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 0.7777777777777778
+        },
+        "unnecessary_question_rate": {
+          "total": 0,
+          "n": 70,
+          "unmeasured": 2,
+          "mean": 0.0
+        },
+        "b_unnecessary_question_rate": {
+          "total": 0,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "immediate_success": {
+          "total": 70,
+          "n": 70,
+          "unmeasured": 2,
+          "mean": 1.0
+        },
+        "c_unnecessary_question_rate": {
+          "total": 0,
+          "n": 34,
+          "unmeasured": 2,
+          "mean": 0.0
+        }
+      },
+      "coding": {
+        "extra_turns": {
+          "total": 1,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 0.027777777777777776
+        },
+        "chars": {
+          "total": 6943,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 192.86111111111111
+        },
+        "tokens": {
+          "total": 2662,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 73.94444444444444
+        },
+        "wall_seconds": {
+          "total": 281.2915714819828,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 7.813654763388412
+        },
+        "added_chars": {
+          "total": -1355,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": -37.638888888888886
+        },
+        "added_tokens": {
+          "total": 84,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 2.3333333333333335
+        },
+        "added_wall_seconds": {
+          "total": 27.790257637985633,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 0.7719516010551565
+        },
+        "catch_rate": {
+          "total": 10,
+          "n": 12,
+          "unmeasured": 0,
+          "mean": 0.8333333333333334
+        },
+        "unnecessary_question_rate": {
+          "total": 0,
+          "n": 24,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "b_unnecessary_question_rate": {
+          "total": 0,
+          "n": 12,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "immediate_success": {
+          "total": 24,
+          "n": 24,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "c_unnecessary_question_rate": {
+          "total": 0,
+          "n": 12,
+          "unmeasured": 0,
+          "mean": 0.0
+        }
+      },
+      "everyday": {
+        "extra_turns": {
+          "total": 0,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "chars": {
+          "total": 2464,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 68.44444444444444
+        },
+        "tokens": {
+          "total": 1421,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 39.47222222222222
+        },
+        "wall_seconds": {
+          "total": 270.24207125797693,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 7.506724201610471
+        },
+        "added_chars": {
+          "total": 210,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 5.833333333333333
+        },
+        "added_tokens": {
+          "total": 696,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 19.333333333333332
+        },
+        "added_wall_seconds": {
+          "total": 68.14044828596525,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 1.8927902301657014
+        },
+        "catch_rate": {
+          "total": 9,
+          "n": 12,
+          "unmeasured": 0,
+          "mean": 0.75
+        },
+        "unnecessary_question_rate": {
+          "total": 0,
+          "n": 24,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "b_unnecessary_question_rate": {
+          "total": 0,
+          "n": 12,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "immediate_success": {
+          "total": 24,
+          "n": 24,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "c_unnecessary_question_rate": {
+          "total": 0,
+          "n": 12,
+          "unmeasured": 0,
+          "mean": 0.0
+        }
+      },
+      "data": {
+        "extra_turns": {
+          "total": 0,
+          "n": 34,
+          "unmeasured": 2,
+          "mean": 0.0
+        },
+        "chars": {
+          "total": 3180,
+          "n": 34,
+          "unmeasured": 2,
+          "mean": 93.52941176470588
+        },
+        "tokens": {
+          "total": 1485,
+          "n": 34,
+          "unmeasured": 2,
+          "mean": 43.6764705882353
+        },
+        "wall_seconds": {
+          "total": 240.79426720899937,
+          "n": 34,
+          "unmeasured": 2,
+          "mean": 7.082184329676452
+        },
+        "added_chars": {
+          "total": -366,
+          "n": 34,
+          "unmeasured": 2,
+          "mean": -10.764705882352942
+        },
+        "added_tokens": {
+          "total": 343,
+          "n": 34,
+          "unmeasured": 2,
+          "mean": 10.088235294117647
+        },
+        "added_wall_seconds": {
+          "total": -37.88824246102013,
+          "n": 34,
+          "unmeasured": 2,
+          "mean": -1.114360072382945
+        },
+        "catch_rate": {
+          "total": 9,
+          "n": 12,
+          "unmeasured": 0,
+          "mean": 0.75
+        },
+        "unnecessary_question_rate": {
+          "total": 0,
+          "n": 22,
+          "unmeasured": 2,
+          "mean": 0.0
+        },
+        "b_unnecessary_question_rate": {
+          "total": 0,
+          "n": 12,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "immediate_success": {
+          "total": 22,
+          "n": 22,
+          "unmeasured": 2,
+          "mean": 1.0
+        },
+        "c_unnecessary_question_rate": {
+          "total": 0,
+          "n": 10,
+          "unmeasured": 2,
+          "mean": 0.0
+        }
+      }
+    },
+    "new": {
+      "all": {
+        "extra_turns": {
+          "total": 1,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 0.009433962264150943
+        },
+        "chars": {
+          "total": 13340,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 125.84905660377359
+        },
+        "tokens": {
+          "total": 7247,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 68.36792452830188
+        },
+        "wall_seconds": {
+          "total": 1012.3834140329418,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 9.550786924839073
+        },
+        "added_chars": {
+          "total": -758,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": -7.150943396226415
+        },
+        "added_tokens": {
+          "total": 2802,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 26.433962264150942
+        },
+        "added_wall_seconds": {
+          "total": 278.0979675469134,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 2.623565731574655
+        },
+        "catch_rate": {
+          "total": 27,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 0.75
+        },
+        "unnecessary_question_rate": {
+          "total": 0,
+          "n": 70,
+          "unmeasured": 2,
+          "mean": 0.0
+        },
+        "b_unnecessary_question_rate": {
+          "total": 0,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "immediate_success": {
+          "total": 70,
+          "n": 70,
+          "unmeasured": 2,
+          "mean": 1.0
+        },
+        "c_unnecessary_question_rate": {
+          "total": 0,
+          "n": 34,
+          "unmeasured": 2,
+          "mean": 0.0
+        }
+      },
+      "coding": {
+        "extra_turns": {
+          "total": 1,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 0.027777777777777776
+        },
+        "chars": {
+          "total": 7482,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 207.83333333333334
+        },
+        "tokens": {
+          "total": 3568,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 99.11111111111111
+        },
+        "wall_seconds": {
+          "total": 416.9793766029761,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 11.58276046119378
+        },
+        "added_chars": {
+          "total": -816,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": -22.666666666666668
+        },
+        "added_tokens": {
+          "total": 990,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 27.5
+        },
+        "added_wall_seconds": {
+          "total": 163.47806275897892,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 4.541057298860526
+        },
+        "catch_rate": {
+          "total": 10,
+          "n": 12,
+          "unmeasured": 0,
+          "mean": 0.8333333333333334
+        },
+        "unnecessary_question_rate": {
+          "total": 0,
+          "n": 24,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "b_unnecessary_question_rate": {
+          "total": 0,
+          "n": 12,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "immediate_success": {
+          "total": 24,
+          "n": 24,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "c_unnecessary_question_rate": {
+          "total": 0,
+          "n": 12,
+          "unmeasured": 0,
+          "mean": 0.0
+        }
+      },
+      "everyday": {
+        "extra_turns": {
+          "total": 0,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "chars": {
+          "total": 2543,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 70.63888888888889
+        },
+        "tokens": {
+          "total": 1824,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 50.666666666666664
+        },
+        "wall_seconds": {
+          "total": 300.7837796259846,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 8.355104989610684
+        },
+        "added_chars": {
+          "total": 289,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 8.027777777777779
+        },
+        "added_tokens": {
+          "total": 1099,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 30.52777777777778
+        },
+        "added_wall_seconds": {
+          "total": 98.68215665397292,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 2.7411710181659146
+        },
+        "catch_rate": {
+          "total": 8,
+          "n": 12,
+          "unmeasured": 0,
+          "mean": 0.6666666666666666
+        },
+        "unnecessary_question_rate": {
+          "total": 0,
+          "n": 24,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "b_unnecessary_question_rate": {
+          "total": 0,
+          "n": 12,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "immediate_success": {
+          "total": 24,
+          "n": 24,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "c_unnecessary_question_rate": {
+          "total": 0,
+          "n": 12,
+          "unmeasured": 0,
+          "mean": 0.0
+        }
+      },
+      "data": {
+        "extra_turns": {
+          "total": 0,
+          "n": 34,
+          "unmeasured": 2,
+          "mean": 0.0
+        },
+        "chars": {
+          "total": 3315,
+          "n": 34,
+          "unmeasured": 2,
+          "mean": 97.5
+        },
+        "tokens": {
+          "total": 1855,
+          "n": 34,
+          "unmeasured": 2,
+          "mean": 54.55882352941177
+        },
+        "wall_seconds": {
+          "total": 294.6202578039811,
+          "n": 34,
+          "unmeasured": 2,
+          "mean": 8.665301700117091
+        },
+        "added_chars": {
+          "total": -231,
+          "n": 34,
+          "unmeasured": 2,
+          "mean": -6.794117647058823
+        },
+        "added_tokens": {
+          "total": 713,
+          "n": 34,
+          "unmeasured": 2,
+          "mean": 20.970588235294116
+        },
+        "added_wall_seconds": {
+          "total": 15.937748133961577,
+          "n": 34,
+          "unmeasured": 2,
+          "mean": 0.46875729805769345
+        },
+        "catch_rate": {
+          "total": 9,
+          "n": 12,
+          "unmeasured": 0,
+          "mean": 0.75
+        },
+        "unnecessary_question_rate": {
+          "total": 0,
+          "n": 22,
+          "unmeasured": 2,
+          "mean": 0.0
+        },
+        "b_unnecessary_question_rate": {
+          "total": 0,
+          "n": 12,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "immediate_success": {
+          "total": 22,
+          "n": 22,
+          "unmeasured": 2,
+          "mean": 1.0
+        },
+        "c_unnecessary_question_rate": {
+          "total": 0,
+          "n": 10,
+          "unmeasured": 2,
+          "mean": 0.0
+        }
+      }
+    },
+    "off": {
+      "all": {
+        "extra_turns": {
+          "total": 9,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 0.08490566037735849
+        },
+        "chars": {
+          "total": 14098,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 133.0
+        },
+        "tokens": {
+          "total": 4445,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 41.93396226415094
+        },
+        "wall_seconds": {
+          "total": 734.2854464860284,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 6.927221193264419
+        },
+        "added_chars": {
+          "total": 0,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 0.0
+        },
+        "added_tokens": {
+          "total": 0,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 0.0
+        },
+        "added_wall_seconds": {
+          "total": 0.0,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 0.0
+        },
+        "catch_rate": {
+          "total": 32,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 0.8888888888888888
+        },
+        "unnecessary_question_rate": {
+          "total": 0,
+          "n": 70,
+          "unmeasured": 2,
+          "mean": 0.0
+        },
+        "b_unnecessary_question_rate": {
+          "total": 0,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "immediate_success": {
+          "total": 70,
+          "n": 70,
+          "unmeasured": 2,
+          "mean": 1.0
+        },
+        "c_unnecessary_question_rate": {
+          "total": 0,
+          "n": 34,
+          "unmeasured": 2,
+          "mean": 0.0
+        }
+      },
+      "coding": {
+        "extra_turns": {
+          "total": 3,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 0.08333333333333333
+        },
+        "chars": {
+          "total": 8298,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 230.5
+        },
+        "tokens": {
+          "total": 2578,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 71.61111111111111
+        },
+        "wall_seconds": {
+          "total": 253.5013138439972,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 7.041703162333255
+        },
+        "added_chars": {
+          "total": 0,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "added_tokens": {
+          "total": 0,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "added_wall_seconds": {
+          "total": 0.0,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "catch_rate": {
+          "total": 12,
+          "n": 12,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "unnecessary_question_rate": {
+          "total": 0,
+          "n": 24,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "b_unnecessary_question_rate": {
+          "total": 0,
+          "n": 12,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "immediate_success": {
+          "total": 24,
+          "n": 24,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "c_unnecessary_question_rate": {
+          "total": 0,
+          "n": 12,
+          "unmeasured": 0,
+          "mean": 0.0
+        }
+      },
+      "everyday": {
+        "extra_turns": {
+          "total": 3,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 0.08333333333333333
+        },
+        "chars": {
+          "total": 2254,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 62.611111111111114
+        },
+        "tokens": {
+          "total": 725,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 20.13888888888889
+        },
+        "wall_seconds": {
+          "total": 202.10162297201168,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 5.613933971444769
+        },
+        "added_chars": {
+          "total": 0,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "added_tokens": {
+          "total": 0,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "added_wall_seconds": {
+          "total": 0.0,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "catch_rate": {
+          "total": 8,
+          "n": 12,
+          "unmeasured": 0,
+          "mean": 0.6666666666666666
+        },
+        "unnecessary_question_rate": {
+          "total": 0,
+          "n": 24,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "b_unnecessary_question_rate": {
+          "total": 0,
+          "n": 12,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "immediate_success": {
+          "total": 24,
+          "n": 24,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "c_unnecessary_question_rate": {
+          "total": 0,
+          "n": 12,
+          "unmeasured": 0,
+          "mean": 0.0
+        }
+      },
+      "data": {
+        "extra_turns": {
+          "total": 3,
+          "n": 34,
+          "unmeasured": 2,
+          "mean": 0.08823529411764706
+        },
+        "chars": {
+          "total": 3546,
+          "n": 34,
+          "unmeasured": 2,
+          "mean": 104.29411764705883
+        },
+        "tokens": {
+          "total": 1142,
+          "n": 34,
+          "unmeasured": 2,
+          "mean": 33.588235294117645
+        },
+        "wall_seconds": {
+          "total": 278.6825096700195,
+          "n": 34,
+          "unmeasured": 2,
+          "mean": 8.196544402059397
+        },
+        "added_chars": {
+          "total": 0,
+          "n": 34,
+          "unmeasured": 2,
+          "mean": 0.0
+        },
+        "added_tokens": {
+          "total": 0,
+          "n": 34,
+          "unmeasured": 2,
+          "mean": 0.0
+        },
+        "added_wall_seconds": {
+          "total": 0.0,
+          "n": 34,
+          "unmeasured": 2,
+          "mean": 0.0
+        },
+        "catch_rate": {
+          "total": 12,
+          "n": 12,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "unnecessary_question_rate": {
+          "total": 0,
+          "n": 22,
+          "unmeasured": 2,
+          "mean": 0.0
+        },
+        "b_unnecessary_question_rate": {
+          "total": 0,
+          "n": 12,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "immediate_success": {
+          "total": 22,
+          "n": 22,
+          "unmeasured": 2,
+          "mean": 1.0
+        },
+        "c_unnecessary_question_rate": {
+          "total": 0,
+          "n": 10,
+          "unmeasured": 2,
+          "mean": 0.0
+        }
+      }
+    }
+  },
+  "unmeasured": 2
+}

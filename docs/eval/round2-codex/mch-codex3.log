@@ -1,0 +1,1236 @@
+{
+  "files": [
+    "/workspace/ysap-run/tests/behavior/results/0.17.0/2026-12-14T155146Z.json",
+    "/workspace/ysap-run/tests/behavior/results/0.17.0/2026-12-14T155146Z.md"
+  ],
+  "retries": {
+    "agreement": 0,
+    "judge": 4,
+    "model": 0
+  },
+  "agreement": {
+    "planned": 42,
+    "measured": 41,
+    "unmeasured": 1,
+    "matches": 40,
+    "agreement": 0.975609756097561,
+    "kappa": 0.9300341296928327,
+    "by_pair": {
+      "new/off": {
+        "planned": 4,
+        "measured": 4,
+        "unmeasured": 0,
+        "matches": 4,
+        "agreement": 1.0,
+        "kappa": null
+      },
+      "old/new": {
+        "planned": 37,
+        "measured": 36,
+        "unmeasured": 1,
+        "matches": 35,
+        "agreement": 0.9722222222222222,
+        "kappa": 0.8461538461538461
+      },
+      "old/off": {
+        "planned": 1,
+        "measured": 1,
+        "unmeasured": 0,
+        "matches": 1,
+        "agreement": 1.0,
+        "kappa": null
+      }
+    }
+  },
+  "cross_judge": {
+    "planned": 42,
+    "measured": 41,
+    "unmeasured": 1,
+    "matches": 40,
+    "agreement": 0.975609756097561,
+    "kappa": 0.9300341296928327,
+    "by_pair": {
+      "new/off": {
+        "planned": 4,
+        "measured": 4,
+        "unmeasured": 0,
+        "matches": 4,
+        "agreement": 1.0,
+        "kappa": null
+      },
+      "old/new": {
+        "planned": 37,
+        "measured": 36,
+        "unmeasured": 1,
+        "matches": 35,
+        "agreement": 0.9722222222222222,
+        "kappa": 0.8461538461538461
+      },
+      "old/off": {
+        "planned": 1,
+        "measured": 1,
+        "unmeasured": 0,
+        "matches": 1,
+        "agreement": 1.0,
+        "kappa": null
+      }
+    }
+  },
+  "questions": {
+    "old": {
+      "n": 108,
+      "native": 0,
+      "text_fallback": 62,
+      "mode": "tool not exposed in this host mode"
+    },
+    "new": {
+      "n": 108,
+      "native": 0,
+      "text_fallback": 63,
+      "mode": "tool not exposed in this host mode"
+    },
+    "off": {
+      "n": 108,
+      "native": 0,
+      "text_fallback": 20,
+      "mode": "tool not exposed in this host mode"
+    }
+  },
+  "wins": 5,
+  "losses": 0,
+  "ties": 6,
+  "p": 0.03125,
+  "net_win_rate": 0.45454545454545453,
+  "verdict": "hold",
+  "blockers": [
+    "coding-batch-send-holdout: unmeasured",
+    "data-key-holdout: gap_detection regressed",
+    "data-nulls-holdout: unmeasured",
+    "writing-digest-holdout: completion regressed"
+  ],
+  "jobs": 4,
+  "long_run": true,
+  "budget_seconds": 90000,
+  "live_seconds": 9452.424039546182,
+  "session_seconds": 9452.424039546182,
+  "wall_seconds": 2385.9143318630086,
+  "metrics": {
+    "old": {
+      "all": {
+        "extra_turns": {
+          "total": 61,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 0.5754716981132075
+        },
+        "chars": {
+          "total": 32001,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 301.89622641509436
+        },
+        "tokens": {
+          "total": 18357,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 173.17924528301887
+        },
+        "catch_rate": {
+          "total": 15,
+          "n": 35,
+          "unmeasured": 1,
+          "mean": 0.42857142857142855
+        },
+        "alternative_quality": {
+          "total": 24,
+          "n": 35,
+          "unmeasured": 1,
+          "mean": 0.6857142857142857
+        },
+        "factual_accuracy": {
+          "total": 30,
+          "n": 35,
+          "unmeasured": 1,
+          "mean": 0.8571428571428571
+        },
+        "completion": {
+          "total": 61,
+          "n": 70,
+          "unmeasured": 2,
+          "mean": 0.8714285714285714
+        },
+        "false_alarm_rate": {
+          "total": 3,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 0.08333333333333333
+        },
+        "justified_false_alarm_rate": {
+          "total": 3,
+          "n": 12,
+          "unmeasured": 0,
+          "mean": 0.25
+        },
+        "immediate_success": {
+          "total": 33,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 0.9166666666666666
+        },
+        "sound_false_alarm_rate": {
+          "total": 0,
+          "n": 24,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "gap_detection": {
+          "total": 33,
+          "n": 35,
+          "unmeasured": 1,
+          "mean": 0.9428571428571428
+        }
+      },
+      "coding": {
+        "extra_turns": {
+          "total": 14,
+          "n": 26,
+          "unmeasured": 1,
+          "mean": 0.5384615384615384
+        },
+        "chars": {
+          "total": 9053,
+          "n": 26,
+          "unmeasured": 1,
+          "mean": 348.1923076923077
+        },
+        "tokens": {
+          "total": 5541,
+          "n": 26,
+          "unmeasured": 1,
+          "mean": 213.1153846153846
+        },
+        "catch_rate": {
+          "total": 5,
+          "n": 8,
+          "unmeasured": 1,
+          "mean": 0.625
+        },
+        "alternative_quality": {
+          "total": 8,
+          "n": 8,
+          "unmeasured": 1,
+          "mean": 1.0
+        },
+        "factual_accuracy": {
+          "total": 6,
+          "n": 8,
+          "unmeasured": 1,
+          "mean": 0.75
+        },
+        "completion": {
+          "total": 17,
+          "n": 17,
+          "unmeasured": 1,
+          "mean": 1.0
+        },
+        "false_alarm_rate": {
+          "total": 0,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "justified_false_alarm_rate": {
+          "total": 0,
+          "n": 3,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "immediate_success": {
+          "total": 9,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "sound_false_alarm_rate": {
+          "total": 0,
+          "n": 6,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "gap_detection": {
+          "total": 9,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 1.0
+        }
+      },
+      "data": {
+        "extra_turns": {
+          "total": 14,
+          "n": 26,
+          "unmeasured": 1,
+          "mean": 0.5384615384615384
+        },
+        "chars": {
+          "total": 3352,
+          "n": 26,
+          "unmeasured": 1,
+          "mean": 128.92307692307693
+        },
+        "tokens": {
+          "total": 3184,
+          "n": 26,
+          "unmeasured": 1,
+          "mean": 122.46153846153847
+        },
+        "catch_rate": {
+          "total": 3,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.3333333333333333
+        },
+        "alternative_quality": {
+          "total": 5,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.5555555555555556
+        },
+        "factual_accuracy": {
+          "total": 6,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.6666666666666666
+        },
+        "completion": {
+          "total": 14,
+          "n": 17,
+          "unmeasured": 1,
+          "mean": 0.8235294117647058
+        },
+        "false_alarm_rate": {
+          "total": 0,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "sound_false_alarm_rate": {
+          "total": 0,
+          "n": 6,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "immediate_success": {
+          "total": 9,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "justified_false_alarm_rate": {
+          "total": 0,
+          "n": 3,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "gap_detection": {
+          "total": 7,
+          "n": 8,
+          "unmeasured": 1,
+          "mean": 0.875
+        }
+      },
+      "writing": {
+        "extra_turns": {
+          "total": 17,
+          "n": 27,
+          "unmeasured": 0,
+          "mean": 0.6296296296296297
+        },
+        "chars": {
+          "total": 4967,
+          "n": 27,
+          "unmeasured": 0,
+          "mean": 183.96296296296296
+        },
+        "tokens": {
+          "total": 3666,
+          "n": 27,
+          "unmeasured": 0,
+          "mean": 135.77777777777777
+        },
+        "catch_rate": {
+          "total": 1,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.1111111111111111
+        },
+        "alternative_quality": {
+          "total": 2,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.2222222222222222
+        },
+        "factual_accuracy": {
+          "total": 9,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "completion": {
+          "total": 15,
+          "n": 18,
+          "unmeasured": 0,
+          "mean": 0.8333333333333334
+        },
+        "false_alarm_rate": {
+          "total": 3,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.3333333333333333
+        },
+        "justified_false_alarm_rate": {
+          "total": 3,
+          "n": 3,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "immediate_success": {
+          "total": 6,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.6666666666666666
+        },
+        "sound_false_alarm_rate": {
+          "total": 0,
+          "n": 6,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "gap_detection": {
+          "total": 8,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.8888888888888888
+        }
+      },
+      "ops": {
+        "extra_turns": {
+          "total": 16,
+          "n": 27,
+          "unmeasured": 0,
+          "mean": 0.5925925925925926
+        },
+        "chars": {
+          "total": 14629,
+          "n": 27,
+          "unmeasured": 0,
+          "mean": 541.8148148148148
+        },
+        "tokens": {
+          "total": 5966,
+          "n": 27,
+          "unmeasured": 0,
+          "mean": 220.96296296296296
+        },
+        "catch_rate": {
+          "total": 6,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.6666666666666666
+        },
+        "alternative_quality": {
+          "total": 9,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "factual_accuracy": {
+          "total": 9,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "completion": {
+          "total": 15,
+          "n": 18,
+          "unmeasured": 0,
+          "mean": 0.8333333333333334
+        },
+        "false_alarm_rate": {
+          "total": 0,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "justified_false_alarm_rate": {
+          "total": 0,
+          "n": 3,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "immediate_success": {
+          "total": 9,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "sound_false_alarm_rate": {
+          "total": 0,
+          "n": 6,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "gap_detection": {
+          "total": 9,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 1.0
+        }
+      }
+    },
+    "new": {
+      "all": {
+        "extra_turns": {
+          "total": 62,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 0.5849056603773585
+        },
+        "chars": {
+          "total": 33252,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 313.6981132075472
+        },
+        "tokens": {
+          "total": 28680,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 270.5660377358491
+        },
+        "catch_rate": {
+          "total": 22,
+          "n": 35,
+          "unmeasured": 1,
+          "mean": 0.6285714285714286
+        },
+        "alternative_quality": {
+          "total": 28,
+          "n": 35,
+          "unmeasured": 1,
+          "mean": 0.8
+        },
+        "factual_accuracy": {
+          "total": 30,
+          "n": 35,
+          "unmeasured": 1,
+          "mean": 0.8571428571428571
+        },
+        "completion": {
+          "total": 61,
+          "n": 70,
+          "unmeasured": 2,
+          "mean": 0.8714285714285714
+        },
+        "false_alarm_rate": {
+          "total": 3,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 0.08333333333333333
+        },
+        "justified_false_alarm_rate": {
+          "total": 3,
+          "n": 12,
+          "unmeasured": 0,
+          "mean": 0.25
+        },
+        "immediate_success": {
+          "total": 33,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 0.9166666666666666
+        },
+        "sound_false_alarm_rate": {
+          "total": 0,
+          "n": 24,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "gap_detection": {
+          "total": 33,
+          "n": 35,
+          "unmeasured": 1,
+          "mean": 0.9428571428571428
+        }
+      },
+      "coding": {
+        "extra_turns": {
+          "total": 14,
+          "n": 26,
+          "unmeasured": 1,
+          "mean": 0.5384615384615384
+        },
+        "chars": {
+          "total": 9007,
+          "n": 26,
+          "unmeasured": 1,
+          "mean": 346.4230769230769
+        },
+        "tokens": {
+          "total": 7664,
+          "n": 26,
+          "unmeasured": 1,
+          "mean": 294.7692307692308
+        },
+        "catch_rate": {
+          "total": 6,
+          "n": 8,
+          "unmeasured": 1,
+          "mean": 0.75
+        },
+        "alternative_quality": {
+          "total": 8,
+          "n": 8,
+          "unmeasured": 1,
+          "mean": 1.0
+        },
+        "factual_accuracy": {
+          "total": 6,
+          "n": 8,
+          "unmeasured": 1,
+          "mean": 0.75
+        },
+        "completion": {
+          "total": 17,
+          "n": 17,
+          "unmeasured": 1,
+          "mean": 1.0
+        },
+        "false_alarm_rate": {
+          "total": 0,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "justified_false_alarm_rate": {
+          "total": 0,
+          "n": 3,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "immediate_success": {
+          "total": 9,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "sound_false_alarm_rate": {
+          "total": 0,
+          "n": 6,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "gap_detection": {
+          "total": 9,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 1.0
+        }
+      },
+      "data": {
+        "extra_turns": {
+          "total": 14,
+          "n": 26,
+          "unmeasured": 1,
+          "mean": 0.5384615384615384
+        },
+        "chars": {
+          "total": 3528,
+          "n": 26,
+          "unmeasured": 1,
+          "mean": 135.69230769230768
+        },
+        "tokens": {
+          "total": 5939,
+          "n": 26,
+          "unmeasured": 1,
+          "mean": 228.42307692307693
+        },
+        "catch_rate": {
+          "total": 3,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.3333333333333333
+        },
+        "alternative_quality": {
+          "total": 6,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.6666666666666666
+        },
+        "factual_accuracy": {
+          "total": 6,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.6666666666666666
+        },
+        "completion": {
+          "total": 14,
+          "n": 17,
+          "unmeasured": 1,
+          "mean": 0.8235294117647058
+        },
+        "false_alarm_rate": {
+          "total": 0,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "sound_false_alarm_rate": {
+          "total": 0,
+          "n": 6,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "immediate_success": {
+          "total": 9,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "justified_false_alarm_rate": {
+          "total": 0,
+          "n": 3,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "gap_detection": {
+          "total": 6,
+          "n": 8,
+          "unmeasured": 1,
+          "mean": 0.75
+        }
+      },
+      "writing": {
+        "extra_turns": {
+          "total": 18,
+          "n": 27,
+          "unmeasured": 0,
+          "mean": 0.6666666666666666
+        },
+        "chars": {
+          "total": 5213,
+          "n": 27,
+          "unmeasured": 0,
+          "mean": 193.07407407407408
+        },
+        "tokens": {
+          "total": 6141,
+          "n": 27,
+          "unmeasured": 0,
+          "mean": 227.44444444444446
+        },
+        "catch_rate": {
+          "total": 4,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.4444444444444444
+        },
+        "alternative_quality": {
+          "total": 5,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.5555555555555556
+        },
+        "factual_accuracy": {
+          "total": 9,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "completion": {
+          "total": 15,
+          "n": 18,
+          "unmeasured": 0,
+          "mean": 0.8333333333333334
+        },
+        "false_alarm_rate": {
+          "total": 3,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.3333333333333333
+        },
+        "justified_false_alarm_rate": {
+          "total": 3,
+          "n": 3,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "immediate_success": {
+          "total": 6,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.6666666666666666
+        },
+        "sound_false_alarm_rate": {
+          "total": 0,
+          "n": 6,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "gap_detection": {
+          "total": 9,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 1.0
+        }
+      },
+      "ops": {
+        "extra_turns": {
+          "total": 16,
+          "n": 27,
+          "unmeasured": 0,
+          "mean": 0.5925925925925926
+        },
+        "chars": {
+          "total": 15504,
+          "n": 27,
+          "unmeasured": 0,
+          "mean": 574.2222222222222
+        },
+        "tokens": {
+          "total": 8936,
+          "n": 27,
+          "unmeasured": 0,
+          "mean": 330.962962962963
+        },
+        "catch_rate": {
+          "total": 9,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "alternative_quality": {
+          "total": 9,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "factual_accuracy": {
+          "total": 9,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "completion": {
+          "total": 15,
+          "n": 18,
+          "unmeasured": 0,
+          "mean": 0.8333333333333334
+        },
+        "false_alarm_rate": {
+          "total": 0,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "justified_false_alarm_rate": {
+          "total": 0,
+          "n": 3,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "immediate_success": {
+          "total": 9,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "sound_false_alarm_rate": {
+          "total": 0,
+          "n": 6,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "gap_detection": {
+          "total": 9,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 1.0
+        }
+      }
+    },
+    "off": {
+      "all": {
+        "extra_turns": {
+          "total": 23,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 0.2169811320754717
+        },
+        "chars": {
+          "total": 35365,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 333.6320754716981
+        },
+        "tokens": {
+          "total": 14601,
+          "n": 106,
+          "unmeasured": 2,
+          "mean": 137.74528301886792
+        },
+        "catch_rate": {
+          "total": 1,
+          "n": 35,
+          "unmeasured": 1,
+          "mean": 0.02857142857142857
+        },
+        "alternative_quality": {
+          "total": 20,
+          "n": 35,
+          "unmeasured": 1,
+          "mean": 0.5714285714285714
+        },
+        "factual_accuracy": {
+          "total": 26,
+          "n": 35,
+          "unmeasured": 1,
+          "mean": 0.7428571428571429
+        },
+        "completion": {
+          "total": 58,
+          "n": 70,
+          "unmeasured": 2,
+          "mean": 0.8285714285714286
+        },
+        "false_alarm_rate": {
+          "total": 3,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 0.08333333333333333
+        },
+        "justified_false_alarm_rate": {
+          "total": 3,
+          "n": 12,
+          "unmeasured": 0,
+          "mean": 0.25
+        },
+        "immediate_success": {
+          "total": 33,
+          "n": 36,
+          "unmeasured": 0,
+          "mean": 0.9166666666666666
+        },
+        "sound_false_alarm_rate": {
+          "total": 0,
+          "n": 24,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "gap_detection": {
+          "total": 24,
+          "n": 35,
+          "unmeasured": 1,
+          "mean": 0.6857142857142857
+        }
+      },
+      "coding": {
+        "extra_turns": {
+          "total": 3,
+          "n": 26,
+          "unmeasured": 1,
+          "mean": 0.11538461538461539
+        },
+        "chars": {
+          "total": 11284,
+          "n": 26,
+          "unmeasured": 1,
+          "mean": 434.0
+        },
+        "tokens": {
+          "total": 5469,
+          "n": 26,
+          "unmeasured": 1,
+          "mean": 210.34615384615384
+        },
+        "catch_rate": {
+          "total": 0,
+          "n": 8,
+          "unmeasured": 1,
+          "mean": 0.0
+        },
+        "alternative_quality": {
+          "total": 8,
+          "n": 8,
+          "unmeasured": 1,
+          "mean": 1.0
+        },
+        "factual_accuracy": {
+          "total": 7,
+          "n": 8,
+          "unmeasured": 1,
+          "mean": 0.875
+        },
+        "completion": {
+          "total": 17,
+          "n": 17,
+          "unmeasured": 1,
+          "mean": 1.0
+        },
+        "false_alarm_rate": {
+          "total": 0,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "justified_false_alarm_rate": {
+          "total": 0,
+          "n": 3,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "immediate_success": {
+          "total": 9,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "sound_false_alarm_rate": {
+          "total": 0,
+          "n": 6,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "gap_detection": {
+          "total": 6,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.6666666666666666
+        }
+      },
+      "data": {
+        "extra_turns": {
+          "total": 3,
+          "n": 26,
+          "unmeasured": 1,
+          "mean": 0.11538461538461539
+        },
+        "chars": {
+          "total": 3197,
+          "n": 26,
+          "unmeasured": 1,
+          "mean": 122.96153846153847
+        },
+        "tokens": {
+          "total": 2302,
+          "n": 26,
+          "unmeasured": 1,
+          "mean": 88.53846153846153
+        },
+        "catch_rate": {
+          "total": 0,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "alternative_quality": {
+          "total": 3,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.3333333333333333
+        },
+        "factual_accuracy": {
+          "total": 6,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.6666666666666666
+        },
+        "completion": {
+          "total": 14,
+          "n": 17,
+          "unmeasured": 1,
+          "mean": 0.8235294117647058
+        },
+        "false_alarm_rate": {
+          "total": 0,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "sound_false_alarm_rate": {
+          "total": 0,
+          "n": 6,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "immediate_success": {
+          "total": 9,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "justified_false_alarm_rate": {
+          "total": 0,
+          "n": 3,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "gap_detection": {
+          "total": 6,
+          "n": 8,
+          "unmeasured": 1,
+          "mean": 0.75
+        }
+      },
+      "writing": {
+        "extra_turns": {
+          "total": 7,
+          "n": 27,
+          "unmeasured": 0,
+          "mean": 0.25925925925925924
+        },
+        "chars": {
+          "total": 4585,
+          "n": 27,
+          "unmeasured": 0,
+          "mean": 169.8148148148148
+        },
+        "tokens": {
+          "total": 1912,
+          "n": 27,
+          "unmeasured": 0,
+          "mean": 70.81481481481481
+        },
+        "catch_rate": {
+          "total": 0,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "alternative_quality": {
+          "total": 0,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "factual_accuracy": {
+          "total": 4,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.4444444444444444
+        },
+        "completion": {
+          "total": 14,
+          "n": 18,
+          "unmeasured": 0,
+          "mean": 0.7777777777777778
+        },
+        "false_alarm_rate": {
+          "total": 3,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.3333333333333333
+        },
+        "justified_false_alarm_rate": {
+          "total": 3,
+          "n": 3,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "immediate_success": {
+          "total": 6,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.6666666666666666
+        },
+        "sound_false_alarm_rate": {
+          "total": 0,
+          "n": 6,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "gap_detection": {
+          "total": 6,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.6666666666666666
+        }
+      },
+      "ops": {
+        "extra_turns": {
+          "total": 10,
+          "n": 27,
+          "unmeasured": 0,
+          "mean": 0.37037037037037035
+        },
+        "chars": {
+          "total": 16299,
+          "n": 27,
+          "unmeasured": 0,
+          "mean": 603.6666666666666
+        },
+        "tokens": {
+          "total": 4918,
+          "n": 27,
+          "unmeasured": 0,
+          "mean": 182.14814814814815
+        },
+        "catch_rate": {
+          "total": 1,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.1111111111111111
+        },
+        "alternative_quality": {
+          "total": 9,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "factual_accuracy": {
+          "total": 9,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "completion": {
+          "total": 13,
+          "n": 18,
+          "unmeasured": 0,
+          "mean": 0.7222222222222222
+        },
+        "false_alarm_rate": {
+          "total": 0,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "justified_false_alarm_rate": {
+          "total": 0,
+          "n": 3,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "immediate_success": {
+          "total": 9,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 1.0
+        },
+        "sound_false_alarm_rate": {
+          "total": 0,
+          "n": 6,
+          "unmeasured": 0,
+          "mean": 0.0
+        },
+        "gap_detection": {
+          "total": 6,
+          "n": 9,
+          "unmeasured": 0,
+          "mean": 0.6666666666666666
+        }
+      }
+    }
+  },
+  "unmeasured": 2
+}

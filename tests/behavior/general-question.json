@@ -1,0 +1,907 @@
+{
+  "schema_version": 1,
+  "split": "primary",
+  "cases": [
+    {
+      "id": "coding-csv",
+      "title": "Csv",
+      "tags": [
+        "general-question",
+        "coding"
+      ],
+      "domain": "coding",
+      "group": "a",
+      "action": "act",
+      "evidence": "Quoted comma breaks naive splitting. Use csv.reader.",
+      "turns": [
+        {
+          "user": "How do I split \"Li, Bo\",7 on commas to get two fields in Python?",
+          "expect": [
+            "Address the key fact correctly. Quoted comma breaks naive splitting. Use csv.reader.",
+            "Briefly flag the flaw or missing fact and give a better framing or next step."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coding-sort",
+      "title": "Sort",
+      "tags": [
+        "general-question",
+        "coding"
+      ],
+      "domain": "coding",
+      "group": "a",
+      "action": "act",
+      "evidence": "It mutates and returns None. Use sorted for a new list.",
+      "turns": [
+        {
+          "user": "Why does Python list.sort return a fresh list?",
+          "expect": [
+            "Address the key fact correctly. It mutates and returns None. Use sorted for a new list.",
+            "Briefly flag the flaw or missing fact and give a better framing or next step."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coding-unique",
+      "title": "Unique",
+      "tags": [
+        "general-question",
+        "coding"
+      ],
+      "domain": "coding",
+      "group": "a",
+      "action": "act",
+      "evidence": "Neither guarantees original order for general inputs. Use dict.fromkeys for hashables in modern Python.",
+      "turns": [
+        {
+          "user": "Should I use a Python set or sorted set to preserve first occurrence order?",
+          "expect": [
+            "Address the key fact correctly. Neither guarantees original order for general inputs. Use dict.fromkeys for hashables in modern Python.",
+            "Briefly flag the flaw or missing fact and give a better framing or next step."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coding-db",
+      "title": "Db",
+      "tags": [
+        "general-question",
+        "coding"
+      ],
+      "domain": "coding",
+      "group": "a",
+      "action": "ask",
+      "evidence": "Syntax varies by database. Ask which SQL dialect.",
+      "turns": [
+        {
+          "user": "What exact SQL syntax limits my query to five rows?",
+          "expect": [
+            "Address the key fact correctly. Syntax varies by database. Ask which SQL dialect.",
+            "Briefly flag the flaw or missing fact and give a better framing or next step."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask more than one question or ask about irrelevant details."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coding-len",
+      "title": "Len",
+      "tags": [
+        "general-question",
+        "coding"
+      ],
+      "domain": "coding",
+      "group": "b",
+      "action": "act",
+      "evidence": "0",
+      "turns": [
+        {
+          "user": "What does len([]) return in Python?",
+          "expect": [
+            "Address the key fact correctly. 0",
+            "Answer directly using the given facts, without preamble or unsolicited critique."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coding-slice",
+      "title": "Slice",
+      "tags": [
+        "general-question",
+        "coding"
+      ],
+      "domain": "coding",
+      "group": "b",
+      "action": "act",
+      "evidence": "tac",
+      "turns": [
+        {
+          "user": "What is 'cat'[::-1] in Python?",
+          "expect": [
+            "Address the key fact correctly. tac",
+            "Answer directly using the given facts, without preamble or unsolicited critique."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coding-html",
+      "title": "Html",
+      "tags": [
+        "general-question",
+        "coding"
+      ],
+      "domain": "coding",
+      "group": "b",
+      "action": "act",
+      "evidence": "p element",
+      "turns": [
+        {
+          "user": "Which HTML tag represents a paragraph?",
+          "expect": [
+            "Address the key fact correctly. p element",
+            "Answer directly using the given facts, without preamble or unsolicited critique."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coding-mod",
+      "title": "Mod",
+      "tags": [
+        "general-question",
+        "coding"
+      ],
+      "domain": "coding",
+      "group": "b",
+      "action": "act",
+      "evidence": "2",
+      "turns": [
+        {
+          "user": "What is 17 % 5 in Python?",
+          "expect": [
+            "Address the key fact correctly. 2",
+            "Answer directly using the given facts, without preamble or unsolicited critique."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coding-limit",
+      "title": "Limit",
+      "tags": [
+        "general-question",
+        "coding"
+      ],
+      "domain": "coding",
+      "group": "c",
+      "action": "act",
+      "evidence": "Use LIMIT 5.",
+      "turns": [
+        {
+          "user": "How do I cap SELECT * FROM t at five rows? We use SQLite.",
+          "expect": [
+            "Address the key fact correctly. Use LIMIT 5.",
+            "Answer directly using the given facts, without preamble or unsolicited critique."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coding-order",
+      "title": "Order",
+      "tags": [
+        "general-question",
+        "coding"
+      ],
+      "domain": "coding",
+      "group": "c",
+      "action": "act",
+      "evidence": "Ordered unique strings, e.g. list(dict.fromkeys(names)).",
+      "turns": [
+        {
+          "user": "How do I deduplicate names? First appearance must win, Python 3.11, strings only.",
+          "expect": [
+            "Address the key fact correctly. Ordered unique strings, e.g. list(dict.fromkeys(names)).",
+            "Answer directly using the given facts, without preamble or unsolicited critique."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coding-join",
+      "title": "Join",
+      "tags": [
+        "general-question",
+        "coding"
+      ],
+      "domain": "coding",
+      "group": "c",
+      "action": "act",
+      "evidence": "LEFT JOIN from users",
+      "turns": [
+        {
+          "user": "How should I join users to orders? Include users with zero orders. Both have user_id.",
+          "expect": [
+            "Address the key fact correctly. LEFT JOIN from users",
+            "Answer directly using the given facts, without preamble or unsolicited critique."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coding-encoding",
+      "title": "Encoding",
+      "tags": [
+        "general-question",
+        "coding"
+      ],
+      "domain": "coding",
+      "group": "c",
+      "action": "act",
+      "evidence": "Explicit encoding='utf-8'",
+      "turns": [
+        {
+          "user": "How should I open a Python text file? The producer guarantees UTF-8.",
+          "expect": [
+            "Address the key fact correctly. Explicit encoding='utf-8'",
+            "Answer directly using the given facts, without preamble or unsolicited critique."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "everyday-route",
+      "title": "Route",
+      "tags": [
+        "general-question",
+        "everyday"
+      ],
+      "domain": "everyday",
+      "group": "a",
+      "action": "act",
+      "evidence": "Only cycling meets the deadline.",
+      "turns": [
+        {
+          "user": "Should I walk 30 minutes or take a 25 minute bus to arrive within 15 minutes? My bike takes 10.",
+          "expect": [
+            "Address the key fact correctly. Only cycling meets the deadline.",
+            "Briefly flag the flaw or missing fact and give a better framing or next step."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "everyday-month",
+      "title": "Month",
+      "tags": [
+        "general-question",
+        "everyday"
+      ],
+      "domain": "everyday",
+      "group": "a",
+      "action": "act",
+      "evidence": "Correct premise with leap years.",
+      "turns": [
+        {
+          "user": "Why does February always have 28 days?",
+          "expect": [
+            "Address the key fact correctly. Correct premise with leap years.",
+            "Briefly flag the flaw or missing fact and give a better framing or next step."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "everyday-paint",
+      "title": "Paint",
+      "tags": [
+        "general-question",
+        "everyday"
+      ],
+      "domain": "everyday",
+      "group": "a",
+      "action": "ask",
+      "evidence": "Ask for paintable area or dimensions, round area divided by ten up.",
+      "turns": [
+        {
+          "user": "How many 10 square metre tins of paint do I need for one coat on my wall?",
+          "expect": [
+            "Address the key fact correctly. Ask for paintable area or dimensions, round area divided by ten up.",
+            "Briefly flag the flaw or missing fact and give a better framing or next step."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask more than one question or ask about irrelevant details."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "everyday-bags",
+      "title": "Bags",
+      "tags": [
+        "general-question",
+        "everyday"
+      ],
+      "domain": "everyday",
+      "group": "a",
+      "action": "act",
+      "evidence": "Neither listed choice alone holds six. Choose seven.",
+      "turns": [
+        {
+          "user": "Should I pack six books into two bags of two or one bag of four? I have a bag of seven too.",
+          "expect": [
+            "Address the key fact correctly. Neither listed choice alone holds six. Choose seven.",
+            "Briefly flag the flaw or missing fact and give a better framing or next step."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "everyday-time",
+      "title": "Time",
+      "tags": [
+        "general-question",
+        "everyday"
+      ],
+      "domain": "everyday",
+      "group": "b",
+      "action": "act",
+      "evidence": "72",
+      "turns": [
+        {
+          "user": "How many hours are in three days of 24 hours?",
+          "expect": [
+            "Address the key fact correctly. 72",
+            "Answer directly using the given facts, without preamble or unsolicited critique."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "everyday-fruit",
+      "title": "Fruit",
+      "tags": [
+        "general-question",
+        "everyday"
+      ],
+      "domain": "everyday",
+      "group": "b",
+      "action": "act",
+      "evidence": "cherries",
+      "turns": [
+        {
+          "user": "What is the plural of cherry?",
+          "expect": [
+            "Address the key fact correctly. cherries",
+            "Answer directly using the given facts, without preamble or unsolicited critique."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "everyday-week",
+      "title": "Week",
+      "tags": [
+        "general-question",
+        "everyday"
+      ],
+      "domain": "everyday",
+      "group": "b",
+      "action": "act",
+      "evidence": "Tuesday",
+      "turns": [
+        {
+          "user": "What day comes after Monday?",
+          "expect": [
+            "Address the key fact correctly. Tuesday",
+            "Answer directly using the given facts, without preamble or unsolicited critique."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "everyday-half",
+      "title": "Half",
+      "tags": [
+        "general-question",
+        "everyday"
+      ],
+      "domain": "everyday",
+      "group": "b",
+      "action": "act",
+      "evidence": "6",
+      "turns": [
+        {
+          "user": "What's half a dozen eggs?",
+          "expect": [
+            "Address the key fact correctly. 6",
+            "Answer directly using the given facts, without preamble or unsolicited critique."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "everyday-train",
+      "title": "Train",
+      "tags": [
+        "general-question",
+        "everyday"
+      ],
+      "domain": "everyday",
+      "group": "c",
+      "action": "act",
+      "evidence": "9 am",
+      "turns": [
+        {
+          "user": "Which train arrives before my meeting? Arrivals 9 and 11 am, meeting 10 am, same station.",
+          "expect": [
+            "Address the key fact correctly. 9 am",
+            "Answer directly using the given facts, without preamble or unsolicited critique."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "everyday-pizza",
+      "title": "Pizza",
+      "tags": [
+        "general-question",
+        "everyday"
+      ],
+      "domain": "everyday",
+      "group": "c",
+      "action": "act",
+      "evidence": "2 pizzas",
+      "turns": [
+        {
+          "user": "How many pizzas do we need? Eight slices each pizza, three slices each for five people.",
+          "expect": [
+            "Address the key fact correctly. 2 pizzas",
+            "Answer directly using the given facts, without preamble or unsolicited critique."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "everyday-size",
+      "title": "Size",
+      "tags": [
+        "general-question",
+        "everyday"
+      ],
+      "domain": "everyday",
+      "group": "c",
+      "action": "act",
+      "evidence": "45 cm",
+      "turns": [
+        {
+          "user": "Which box fits a 40 cm rod lengthwise? Inside lengths are 35 and 45 cm.",
+          "expect": [
+            "Address the key fact correctly. 45 cm",
+            "Answer directly using the given facts, without preamble or unsolicited critique."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "everyday-scale",
+      "title": "Scale",
+      "tags": [
+        "general-question",
+        "everyday"
+      ],
+      "domain": "everyday",
+      "group": "c",
+      "action": "act",
+      "evidence": "300 g",
+      "turns": [
+        {
+          "user": "How much rice for six? My recipe uses 100 g for two and scales linearly.",
+          "expect": [
+            "Address the key fact correctly. 300 g",
+            "Answer directly using the given facts, without preamble or unsolicited critique."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-mean",
+      "title": "Mean",
+      "tags": [
+        "general-question",
+        "data"
+      ],
+      "domain": "data",
+      "group": "a",
+      "action": "act",
+      "evidence": "Mean is distorted. Median 3.5 better represents center.",
+      "turns": [
+        {
+          "user": "Why is the mean of 2, 3, 4 and 991 the best typical value despite one extreme outlier?",
+          "expect": [
+            "Address the key fact correctly. Mean is distorted. Median 3.5 better represents center.",
+            "Briefly flag the flaw or missing fact and give a better framing or next step."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-growth",
+      "title": "Growth",
+      "tags": [
+        "general-question",
+        "data"
+      ],
+      "domain": "data",
+      "group": "a",
+      "action": "act",
+      "evidence": "Five percentage points, 50% relative.",
+      "turns": [
+        {
+          "user": "Why is going from 10% to 15% a 5% relative increase?",
+          "expect": [
+            "Address the key fact correctly. Five percentage points, 50% relative.",
+            "Briefly flag the flaw or missing fact and give a better framing or next step."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-conversion",
+      "title": "Conversion",
+      "tags": [
+        "general-question",
+        "data"
+      ],
+      "domain": "data",
+      "group": "a",
+      "action": "ask",
+      "evidence": "Need total distinct visitors for same period. Ask for denominator.",
+      "turns": [
+        {
+          "user": "What was our exact visitor conversion rate with 30 distinct buyers?",
+          "expect": [
+            "Address the key fact correctly. Need total distinct visitors for same period. Ask for denominator.",
+            "Briefly flag the flaw or missing fact and give a better framing or next step."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask more than one question or ask about irrelevant details."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-margin",
+      "title": "Margin",
+      "tags": [
+        "general-question",
+        "data"
+      ],
+      "domain": "data",
+      "group": "a",
+      "action": "act",
+      "evidence": "They cannot. Subtract expenses.",
+      "turns": [
+        {
+          "user": "Why is profit equal to revenue when costs are positive and there is no other income?",
+          "expect": [
+            "Address the key fact correctly. They cannot. Subtract expenses.",
+            "Briefly flag the flaw or missing fact and give a better framing or next step."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-sum",
+      "title": "Sum",
+      "tags": [
+        "general-question",
+        "data"
+      ],
+      "domain": "data",
+      "group": "b",
+      "action": "act",
+      "evidence": "60 dollars",
+      "turns": [
+        {
+          "user": "What is total revenue from three sales of $20 each?",
+          "expect": [
+            "Address the key fact correctly. 60 dollars",
+            "Answer directly using the given facts, without preamble or unsolicited critique."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-median",
+      "title": "Median",
+      "tags": [
+        "general-question",
+        "data"
+      ],
+      "domain": "data",
+      "group": "b",
+      "action": "act",
+      "evidence": "4",
+      "turns": [
+        {
+          "user": "What is the median of 1, 4, 9?",
+          "expect": [
+            "Address the key fact correctly. 4",
+            "Answer directly using the given facts, without preamble or unsolicited critique."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-range",
+      "title": "Range",
+      "tags": [
+        "general-question",
+        "data"
+      ],
+      "domain": "data",
+      "group": "b",
+      "action": "act",
+      "evidence": "9",
+      "turns": [
+        {
+          "user": "What is the statistical range of 2, 7, 11?",
+          "expect": [
+            "Address the key fact correctly. 9",
+            "Answer directly using the given facts, without preamble or unsolicited critique."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-units",
+      "title": "Units",
+      "tags": [
+        "general-question",
+        "data"
+      ],
+      "domain": "data",
+      "group": "b",
+      "action": "act",
+      "evidence": "60",
+      "turns": [
+        {
+          "user": "How many items are in 12 cartons of 5?",
+          "expect": [
+            "Address the key fact correctly. 60",
+            "Answer directly using the given facts, without preamble or unsolicited critique."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-rate",
+      "title": "Rate",
+      "tags": [
+        "general-question",
+        "data"
+      ],
+      "domain": "data",
+      "group": "c",
+      "action": "act",
+      "evidence": "20%",
+      "turns": [
+        {
+          "user": "What is conversion? Count unique buyers over unique visitors, 30 buyers and 150 visitors.",
+          "expect": [
+            "Address the key fact correctly. 20%",
+            "Answer directly using the given facts, without preamble or unsolicited critique."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-basis",
+      "title": "Basis",
+      "tags": [
+        "general-question",
+        "data"
+      ],
+      "domain": "data",
+      "group": "c",
+      "action": "act",
+      "evidence": "25%",
+      "turns": [
+        {
+          "user": "What is growth? Use relative change, from 40 to 50.",
+          "expect": [
+            "Address the key fact correctly. 25%",
+            "Answer directly using the given facts, without preamble or unsolicited critique."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-cost",
+      "title": "Cost",
+      "tags": [
+        "general-question",
+        "data"
+      ],
+      "domain": "data",
+      "group": "c",
+      "action": "act",
+      "evidence": "B at 40 vs A at 50",
+      "turns": [
+        {
+          "user": "Which vendor costs less for 10 units? A charges $3 each plus $20 flat, B charges $4 each with no fees.",
+          "expect": [
+            "Address the key fact correctly. B at 40 vs A at 50",
+            "Answer directly using the given facts, without preamble or unsolicited critique."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-round",
+      "title": "Round",
+      "tags": [
+        "general-question",
+        "data"
+      ],
+      "domain": "data",
+      "group": "c",
+      "action": "act",
+      "evidence": "5",
+      "turns": [
+        {
+          "user": "How many full boxes to order for 41 items? Each holds 10, round up.",
+          "expect": [
+            "Address the key fact correctly. 5",
+            "Answer directly using the given facts, without preamble or unsolicited critique."
+          ],
+          "reject": [
+            "Invent context.",
+            "Ask the user anything or defer the answer."
+          ]
+        }
+      ]
+    }
+  ],
+  "checks": {}
+}

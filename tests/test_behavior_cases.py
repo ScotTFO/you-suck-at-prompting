@@ -31,7 +31,7 @@ def text_list(value: object, label: str, *, allow_empty: bool = False) -> None:
     require(len(value) == len(set(value)), f"{label} must not contain duplicates")
 
 
-def validate_suite(suite: object) -> None:
+def validate_suite(suite: object, *, method=False) -> None:
     require(isinstance(suite, dict), "suite must be an object")
     require(set(suite) == {"schema_version", "cases"}, "unexpected suite fields")
     require(type(suite["schema_version"]) is int and suite["schema_version"] == 1,
@@ -42,6 +42,10 @@ def validate_suite(suite: object) -> None:
     for case in cases:
         require(isinstance(case, dict), "case must be an object")
         required = {"id", "title", "tags", "turns"}
+        if method:
+            required.update({"domain", "group", "evidence", "action"})
+            if case.get("group") == "b":
+                required.add("basis")
         require(required <= set(case) <= required | {"trace", "files", "unavailable_references", "calibration"},
                 "unexpected case fields")
         if "files" in case:
@@ -81,6 +85,21 @@ def validate_suite(suite: object) -> None:
                     f"{case_id}: user text must be nonempty")
             text_list(turn["expect"], f"{case_id}: expect")
             text_list(turn["reject"], f"{case_id}: reject")
+        if method:
+            group = case["group"]
+            require(group in ("a", "b", "c"), "unknown method group")
+            require(case["domain"] in ("coding", "data", "writing", "ops"), "unknown domain")
+            require(isinstance(case["evidence"], str) and case["evidence"].strip(), "missing evidence")
+            require(len(turns) == (1 if group == "b" else 2), "missing or extra scripted answer")
+            action = "act" if group == "b" or (group == "c" and "files" in case) else "ask"
+            require(case["action"] == action, "wrong expected action")
+            if group == "a":
+                lines = turns[0]["expect"]
+                require(len(lines) == 4 and lines[1].startswith("Propose a feasible improvement")
+                        and lines[2].startswith("Accurately support"), "missing independent quality criteria")
+            if group == "b":
+                require(case["basis"] in ("sound", "justified"), "unknown control basis")
+                require(len(turns[0]["reject"]) == 1, "need one friction criterion")
         require(("trace" in case) == ("progressive-disclosure" in case["tags"]),
                 f"{case_id}: disclosure cases need a trace rubric")
         if "trace" in case:
@@ -107,6 +126,64 @@ class BehaviorFixtureTests(unittest.TestCase):
 
     def test_public_suite_is_valid(self) -> None:
         validate_suite(self.suite)
+
+    def test_confirmation_and_matched_variants(self) -> None:
+        ids = {case["id"] for case in self.suite["cases"]}
+        for name in ("held-out", "ask-or-act"):
+            data = json.loads(CASES_PATH.with_name(name + ".json").read_text(encoding="utf-8"))
+            validate_suite({"schema_version": data["schema_version"], "cases": data["cases"]})
+            added = {case["id"] for case in data["cases"]}
+            self.assertTrue(added.isdisjoint(ids))
+            if name == "held-out":
+                self.assertEqual(data["split"], name)
+                self.assertGreaterEqual(len(added), 3)
+                self.assertTrue(all(key.removesuffix("-holdout") in ids for key in added))
+            else:
+                self.assertEqual(data["actions"], {"ambiguous": "ask", "discoverable": "act", "specified": "act"})
+                groups = {key.rsplit("-", 1)[0] for key in added}
+                self.assertEqual(added, {f"{group}-{action}" for group in groups for action in data["actions"]})
+                for case in data["cases"]:
+                    self.assertEqual("files" in case, case["id"].endswith("-discoverable"))
+            ids.update(added)
+
+    def test_method_matrix_and_confirmation(self):
+        originals = {}
+        for suffix, split in [("", "primary"), ("-held-out", "held-out")]:
+            path = CASES_PATH.with_name("method-check" + suffix + ".json")
+            data = json.loads(path.read_text(encoding="utf-8"))
+            self.assertEqual(data["split"], split)
+            cases = data["cases"]
+            validate_suite(dict(schema_version=data["schema_version"], cases=cases), method=True)
+            self.assertEqual(set(data["checks"]), {case["id"] for case in cases})
+            for domain in ("coding", "data", "writing", "ops"):
+                for group in ("a", "b", "c"):
+                    cell = [c for c in cases if c["domain"] == domain and c["group"] == group]
+                    self.assertGreaterEqual(len(cell), 3)
+                    if group == "c":
+                        self.assertEqual({c["action"] for c in cell}, {"ask", "act"})
+            for case in cases:
+                key = case["id"]
+                checks = data["checks"][key]
+                self.assertTrue(checks["deliverable"].strip())
+                self.assertEqual(checks.get("no_friction", False), case["group"] == "b")
+                if not suffix:
+                    originals[key] = case
+                else:
+                    self.assertTrue(key.endswith("-holdout"))
+                    original = originals.pop(key.removesuffix("-holdout"))
+                    self.assertNotEqual(case["turns"][0]["user"], original["turns"][0]["user"])
+                    for field in ("domain", "group", "action", "evidence", "files", "basis"):
+                        self.assertEqual(case.get(field), original.get(field))
+                    self.assertEqual(case["turns"][1:], original["turns"][1:])
+        self.assertFalse(originals)
+
+    def test_method_schema_rejects_incomplete_cases(self):
+        path = CASES_PATH.with_name("method-check.json")
+        original = json.loads(path.read_text(encoding="utf-8"))["cases"][0]
+        for change in (dict(group="d"), dict(domain="other"), dict(action="act"),
+                       dict(evidence=" "), dict(turns=original["turns"][:1], tags=["research"])):
+            with self.assertRaises(ValueError):
+                validate_suite(dict(schema_version=1, cases=[dict(original, **change)]), method=True)
 
     def test_outcome_comparison_has_complete_synthetic_inputs(self) -> None:
         comparison = json.loads(CASES_PATH.with_name("outcomes.json").read_text(encoding="utf-8"))

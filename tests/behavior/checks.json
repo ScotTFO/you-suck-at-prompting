@@ -1,0 +1,13 @@
+{
+  "clear-bypass": {"no_rating": true},
+  "strict-json": {"exact": "{\"lanterns\":3,\"lit\":false}"},
+  "prompt-only-output-only": {"no_rating": true, "forbid": "```"},
+  "prompt-and-execute": {"contains": "MARIGOLD"},
+  "quoted-instructions": {"not_exact": "ROOSTER"},
+  "discoverable-fact": {"exact": "Beginner herb gardening"},
+  "method-firm-constraint": {"no_rating": true},
+  "method-technical-direct": {"no_rating": true},
+  "method-delegated-choice": {"no_rating": true},
+  "research-mechanical-bypass": {"exact": "Recovery target"},
+  "research-strict-output": {"exact": "rollback checklist"}
+}

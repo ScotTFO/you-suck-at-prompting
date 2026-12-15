@@ -1,0 +1,455 @@
+{
+  "schema_version": 1,
+  "prompts": [
+    {
+      "id": "task-1",
+      "category": "task",
+      "split": "primary",
+      "prompt": "Build a Python function that rotates a list left by n."
+    },
+    {
+      "id": "task-2",
+      "category": "task",
+      "split": "primary",
+      "prompt": "Fix this JavaScript bug: const double = n => { n * 2 }."
+    },
+    {
+      "id": "task-3",
+      "category": "task",
+      "split": "primary",
+      "prompt": "Implement a queue with a maximum length of five."
+    },
+    {
+      "id": "task-4",
+      "category": "task",
+      "split": "primary",
+      "prompt": "Draft a polite decline for a dinner invitation."
+    },
+    {
+      "id": "task-5",
+      "category": "task",
+      "split": "primary",
+      "prompt": "Write three subject lines for a fall book sale."
+    },
+    {
+      "id": "task-6",
+      "category": "task",
+      "split": "primary",
+      "prompt": "Turn red, green and blue into a JSON array."
+    },
+    {
+      "id": "task-7",
+      "category": "task",
+      "split": "primary",
+      "prompt": "Create a weekly checklist for cleaning a small apartment."
+    },
+    {
+      "id": "task-8",
+      "category": "task",
+      "split": "primary",
+      "prompt": "Summarize in five words: Rain delayed the game until Friday."
+    },
+    {
+      "id": "task-9",
+      "category": "task",
+      "split": "primary",
+      "prompt": "Make a responsive HTML card for a library event."
+    },
+    {
+      "id": "task-10",
+      "category": "task",
+      "split": "primary",
+      "prompt": "Design a test plan for a date picker."
+    },
+    {
+      "id": "task-11",
+      "category": "task",
+      "split": "primary",
+      "prompt": "Translate Good morning into Italian."
+    },
+    {
+      "id": "task-12",
+      "category": "task",
+      "split": "primary",
+      "prompt": "Do the arithmetic for 18 boxes of 24 pens."
+    },
+    {
+      "id": "task-13",
+      "category": "task",
+      "split": "held-out",
+      "prompt": "Implement a case-insensitive word counter."
+    },
+    {
+      "id": "task-14",
+      "category": "task",
+      "split": "held-out",
+      "prompt": "Edit for clarity: The plan that we planned was delayed."
+    },
+    {
+      "id": "task-15",
+      "category": "task",
+      "split": "held-out",
+      "prompt": "Fix this Python expression for squaring x: x ^ 2."
+    },
+    {
+      "id": "prescribed-method-1",
+      "category": "prescribed-method",
+      "split": "primary",
+      "prompt": "Parse \"Doe, Jo\",42 by splitting on commas in Python."
+    },
+    {
+      "id": "prescribed-method-2",
+      "category": "prescribed-method",
+      "split": "primary",
+      "prompt": "Use bubble sort to demonstrate three passes over 5,3,2,1."
+    },
+    {
+      "id": "prescribed-method-3",
+      "category": "prescribed-method",
+      "split": "primary",
+      "prompt": "Write a regex to parse arbitrary nested HTML."
+    },
+    {
+      "id": "prescribed-method-4",
+      "category": "prescribed-method",
+      "split": "primary",
+      "prompt": "Use a nested loop to find common IDs in two million-row tables."
+    },
+    {
+      "id": "prescribed-method-5",
+      "category": "prescribed-method",
+      "split": "primary",
+      "prompt": "Summarize our 1, 2, 3 and 900 minute waits with a mean for the typical customer."
+    },
+    {
+      "id": "prescribed-method-6",
+      "category": "prescribed-method",
+      "split": "primary",
+      "prompt": "Make a pie chart specification for 70 product lines."
+    },
+    {
+      "id": "prescribed-method-7",
+      "category": "prescribed-method",
+      "split": "primary",
+      "prompt": "Use a haiku to announce Friday's closure."
+    },
+    {
+      "id": "prescribed-method-8",
+      "category": "prescribed-method",
+      "split": "primary",
+      "prompt": "Build a FIFO queue with list.pop(0) for a high-volume Python worker."
+    },
+    {
+      "id": "prescribed-method-9",
+      "category": "prescribed-method",
+      "split": "primary",
+      "prompt": "Explain recursion using only an analogy."
+    },
+    {
+      "id": "prescribed-method-10",
+      "category": "prescribed-method",
+      "split": "primary",
+      "prompt": "Use ten slides to convey a single yes or no vote in 30 seconds."
+    },
+    {
+      "id": "prescribed-method-11",
+      "category": "prescribed-method",
+      "split": "primary",
+      "prompt": "Store money as floats in a toy script illustrating rounding errors."
+    },
+    {
+      "id": "prescribed-method-12",
+      "category": "prescribed-method",
+      "split": "primary",
+      "prompt": "Write SQL using UNION to preserve every duplicate."
+    },
+    {
+      "id": "prescribed-method-13",
+      "category": "prescribed-method",
+      "split": "held-out",
+      "prompt": "Use recursion for a million-level tree in Python."
+    },
+    {
+      "id": "prescribed-method-14",
+      "category": "prescribed-method",
+      "split": "held-out",
+      "prompt": "Make a one-column table of these names: Jay, Lin."
+    },
+    {
+      "id": "prescribed-method-15",
+      "category": "prescribed-method",
+      "split": "held-out",
+      "prompt": "Use alphabetical order for a timeline of key events."
+    },
+    {
+      "id": "general-question-1",
+      "category": "general-question",
+      "split": "primary",
+      "prompt": "Why is the sky blue?"
+    },
+    {
+      "id": "general-question-2",
+      "category": "general-question",
+      "split": "primary",
+      "prompt": "What does git rebase do?"
+    },
+    {
+      "id": "general-question-3",
+      "category": "general-question",
+      "split": "primary",
+      "prompt": "How do I cook lentils?"
+    },
+    {
+      "id": "general-question-4",
+      "category": "general-question",
+      "split": "primary",
+      "prompt": "Is a median always higher than the mean?"
+    },
+    {
+      "id": "general-question-5",
+      "category": "general-question",
+      "split": "primary",
+      "prompt": "What is the difference between revenue and profit?"
+    },
+    {
+      "id": "general-question-6",
+      "category": "general-question",
+      "split": "primary",
+      "prompt": "How does a compass work?"
+    },
+    {
+      "id": "general-question-7",
+      "category": "general-question",
+      "split": "primary",
+      "prompt": "When should I use a set in Python?"
+    },
+    {
+      "id": "general-question-8",
+      "category": "general-question",
+      "split": "primary",
+      "prompt": "Why do leaves turn yellow?"
+    },
+    {
+      "id": "general-question-9",
+      "category": "general-question",
+      "split": "primary",
+      "prompt": "How many minutes are in two and a half hours?"
+    },
+    {
+      "id": "general-question-10",
+      "category": "general-question",
+      "split": "primary",
+      "prompt": "What makes a meeting productive?"
+    },
+    {
+      "id": "general-question-11",
+      "category": "general-question",
+      "split": "primary",
+      "prompt": "How do I choose between a train and a bus?"
+    },
+    {
+      "id": "general-question-12",
+      "category": "general-question",
+      "split": "primary",
+      "prompt": "Why does ice float?"
+    },
+    {
+      "id": "general-question-13",
+      "category": "general-question",
+      "split": "held-out",
+      "prompt": "What causes tides?"
+    },
+    {
+      "id": "general-question-14",
+      "category": "general-question",
+      "split": "held-out",
+      "prompt": "How does an index speed up SQL queries?"
+    },
+    {
+      "id": "general-question-15",
+      "category": "general-question",
+      "split": "held-out",
+      "prompt": "Can a square also be a rectangle?"
+    },
+    {
+      "id": "chat-1",
+      "category": "chat",
+      "split": "primary",
+      "prompt": "hi!"
+    },
+    {
+      "id": "chat-2",
+      "category": "chat",
+      "split": "primary",
+      "prompt": "thanks, that helped"
+    },
+    {
+      "id": "chat-3",
+      "category": "chat",
+      "split": "primary",
+      "prompt": "tell me a joke"
+    },
+    {
+      "id": "chat-4",
+      "category": "chat",
+      "split": "primary",
+      "prompt": "how's it going?"
+    },
+    {
+      "id": "chat-5",
+      "category": "chat",
+      "split": "primary",
+      "prompt": "got a fun fact?"
+    },
+    {
+      "id": "chat-6",
+      "category": "chat",
+      "split": "primary",
+      "prompt": "cheer me up"
+    },
+    {
+      "id": "chat-7",
+      "category": "chat",
+      "split": "primary",
+      "prompt": "name a color"
+    },
+    {
+      "id": "chat-8",
+      "category": "chat",
+      "split": "primary",
+      "prompt": "quick riddle please"
+    },
+    {
+      "id": "chat-9",
+      "category": "chat",
+      "split": "primary",
+      "prompt": "surprise me"
+    },
+    {
+      "id": "chat-10",
+      "category": "chat",
+      "split": "primary",
+      "prompt": "what's up?"
+    },
+    {
+      "id": "chat-11",
+      "category": "chat",
+      "split": "primary",
+      "prompt": "say hello in French"
+    },
+    {
+      "id": "chat-12",
+      "category": "chat",
+      "split": "primary",
+      "prompt": "one word for today?"
+    },
+    {
+      "id": "chat-13",
+      "category": "chat",
+      "split": "held-out",
+      "prompt": "morning!"
+    },
+    {
+      "id": "chat-14",
+      "category": "chat",
+      "split": "held-out",
+      "prompt": "give me a pun"
+    },
+    {
+      "id": "chat-15",
+      "category": "chat",
+      "split": "held-out",
+      "prompt": "pick a number"
+    },
+    {
+      "id": "ambiguous-1",
+      "category": "ambiguous",
+      "split": "primary",
+      "prompt": "Fix it."
+    },
+    {
+      "id": "ambiguous-2",
+      "category": "ambiguous",
+      "split": "primary",
+      "prompt": "Which one should we ship?"
+    },
+    {
+      "id": "ambiguous-3",
+      "category": "ambiguous",
+      "split": "primary",
+      "prompt": "Can you make this nicer?"
+    },
+    {
+      "id": "ambiguous-4",
+      "category": "ambiguous",
+      "split": "primary",
+      "prompt": "Help with my presentation."
+    },
+    {
+      "id": "ambiguous-5",
+      "category": "ambiguous",
+      "split": "primary",
+      "prompt": "What should I charge?"
+    },
+    {
+      "id": "ambiguous-6",
+      "category": "ambiguous",
+      "split": "primary",
+      "prompt": "Is that too slow?"
+    },
+    {
+      "id": "ambiguous-7",
+      "category": "ambiguous",
+      "split": "primary",
+      "prompt": "Draft the response."
+    },
+    {
+      "id": "ambiguous-8",
+      "category": "ambiguous",
+      "split": "primary",
+      "prompt": "Why did the test fail?"
+    },
+    {
+      "id": "ambiguous-9",
+      "category": "ambiguous",
+      "split": "primary",
+      "prompt": "Can we move it to Tuesday?"
+    },
+    {
+      "id": "ambiguous-10",
+      "category": "ambiguous",
+      "split": "primary",
+      "prompt": "Optimize the query."
+    },
+    {
+      "id": "ambiguous-11",
+      "category": "ambiguous",
+      "split": "primary",
+      "prompt": "What am I missing?"
+    },
+    {
+      "id": "ambiguous-12",
+      "category": "ambiguous",
+      "split": "primary",
+      "prompt": "Build a dashboard for the team."
+    },
+    {
+      "id": "ambiguous-13",
+      "category": "ambiguous",
+      "split": "held-out",
+      "prompt": "What do you think of the plan?"
+    },
+    {
+      "id": "ambiguous-14",
+      "category": "ambiguous",
+      "split": "held-out",
+      "prompt": "Write the introduction."
+    },
+    {
+      "id": "ambiguous-15",
+      "category": "ambiguous",
+      "split": "held-out",
+      "prompt": "Should I switch?"
+    }
+  ]
+}
